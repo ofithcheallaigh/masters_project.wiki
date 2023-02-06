@@ -1,4 +1,4 @@
 # Contents
-* [Home][Introduction]
+* [Introduction][introduction]
 
-[Introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
+[introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
