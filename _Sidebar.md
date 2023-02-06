@@ -1,6 +1,6 @@
 # Contents
 * [Introduction][introduction]
-* [Machine Learning at the Edge)[edgeml]
+* [Machine Learning at the Edge][edgeml]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
