@@ -2,6 +2,6 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 
 
 ***
-| Abbreviation /Term | Details |
+| Abbreviation /Term | Explanation |
 |--------------------|---------|
 |IoT | Internet of Things |
