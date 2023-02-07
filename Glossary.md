@@ -4,4 +4,6 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 ***
 | Abbreviation /Term | Explanation |
 |--------------------|---------|
-|IoT | Internet of Things |
+| AI | Artificial Intelligence |
+| IoT | Internet of Things |
+| ML | Machine Learning |
