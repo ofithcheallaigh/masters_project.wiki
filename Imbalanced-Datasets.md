@@ -19,5 +19,9 @@ According to the Google Developers Foundational Course on Machine learning [1], 
 | Moderate | 1% to 2% of the dataset |
 | Extreme | <1% of the dataset | 
 
+The above table tells us that working with any imbalanced dataset is an issue, but the impact that issue could have varies depending on amount of imbalance. This is because classification models in ML are generally built on the assumption that there will be an an equal number of data points for each class [2]
+
 # Sources
 [1] “Imbalanced Data.” Machine Learning . Jul. 18, 2022. https://developers.google.com/machine-learning/data-prep/construct/sampling-splitting/imbalanced-data (accessed: Feb. 08, 2022).
+
+[2] J. Brownlee. "A Gentle Introduction to Imbalanced Classification - MachineLearningMastery.com." MachineLearningMastery.com. https://machinelearningmastery.com/what-is-imbalanced-classification/ (accessed Feb. 8, 2023).
