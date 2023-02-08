@@ -8,3 +8,16 @@ So, let's take a slight step back, before moving forward. If we say, for example
 In the initial "is there an object there" analysis, I applied the whole of the two dataset, because the 'response' variable was either a 'yes' or a 'no'. So in that situation, 9000 samples were being processed for each dataset. But in a grid-by-grid approach, we are looking to model if an object is present in Grid x or not. For this, the grid number becomes the 'response'. We therefore cannot have two datasets with the same grid numbers (i.e. 1 to 9). So, we change the grid number for the "no object" to 0.
 
 Now, if we feed both dataset into the algorithm, and if we take Grid 1 as an example, we not have 1000 samples from Grid 1 being modelled against 9000 samples for Grid 0. This means that the Grid 0 data becomes the majority, or dominant dataset, and therefore creates an imbalance. 
+
+
+# Whys is this a problem?
+According to the Google Developers Foundational Course on Machine learning [1], there are three degrees of imbalance: mild, moderate and extreme. They break the degree of imbalance down as follows:
+
+| Degree of Imbalance | Size of Minority Class |
+|---------------------|------------------------|
+| Mild | 20% to 40% of the dataset |
+| Moderate | 1% to 2% of the dataset |
+| Extreme | <1% of the dataset | 
+
+# Sources
+[1] “Imbalanced Data.” Machine Learning . Jul. 18, 2022. https://developers.google.com/machine-learning/data-prep/construct/sampling-splitting/imbalanced-data (accessed: Feb. 08, 2022).
