@@ -12,10 +12,10 @@ The algorithm used for k-fold cross validation is:
 1. Random;y shuffle the data set
 2. Split the data set into k-groups
 3. For each group 
- * Use a group as a hold-out which will be used as a test data set
- * Take the remaining groups as a training data set
- * For the model on the training set
- * Retain the evaluation scores
+    * Use a group as a hold-out which will be used as a test data set
+    * Take the remaining groups as a training data set
+    * For the model on the training set
+    * Retain the evaluation scores
 4. Summerise the performance of the model using the sample of model evaluation scores
 
 
