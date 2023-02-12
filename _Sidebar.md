@@ -2,7 +2,7 @@
 * [Introduction][introduction]
 * [Glossary][gloss]
 * [Machine Learning at the Edge][edgeml]
-* [Imbalanced Datasets][imbalance]
+    * [Imbalanced Datasets][imbalance]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
