@@ -27,8 +27,7 @@ An important thing to note is that for k-folds, each group will be used at least
 ## Analysis
 When looking at the data set used to determine grid performance, 
 
-![](D:/Courses/UUJ/Research Project/masters_project/Images/grid_analysis_decision_tree_image_matlab.png)
-
+![grid_analysis_decision_tree_image_matlab](https://user-images.githubusercontent.com/11619696/218324408-69699c9c-37ff-43e8-95fb-7c3726b23de0.png)
 
 
 # Sources
