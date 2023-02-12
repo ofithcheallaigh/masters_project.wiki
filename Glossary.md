@@ -5,5 +5,6 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 | Abbreviation /Term | Explanation |
 |--------------------|---------|
 | AI | Artificial Intelligence |
+| DT | Decision Tree |
 | IoT | Internet of Things |
 | ML | Machine Learning |
