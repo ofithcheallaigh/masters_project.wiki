@@ -1,6 +1,10 @@
 # Introduction
+This section will detail background information on decision trees and k-fold cross validation, as well as analysis carried out using these techniques.
 
 ## Decision Trees
+Decision trees (DT) are a supervised learning technique used for classification and regression. The goal of a DT is to generate a model that can predict the outcome by generating decision rules based on training data [1].
+
+DTs are quite popular because they are relatively easy to understand, and the tree can be visualised - however, the tree is not always simple. However, it is important to note that DTs rules can become complex, which means the rules do not generalise well which can lead to over-fitting. There are methods, such as pruning, which can combat this proble.
 
 ## Cross Validation
 Cross validation is a statistical method used to estimate how well  ML models preform. 
@@ -18,6 +22,11 @@ The algorithm used for k-fold cross validation is:
     * Retain the evaluation scores
 4. Summerise the performance of the model using the sample of model evaluation scores
 
+An important thing to note is that for k-folds, each group will be used at least once for the hold-out or test data set.
 
+## Analysis
+When looking at the data set used to determine grid performance, 
 
+# Sources
+[1] https://scikit-learn.org/stable/modules/tree.html
 
