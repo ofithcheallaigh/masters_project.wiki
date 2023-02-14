@@ -2,6 +2,7 @@
 * [Introduction][introduction]
 * [Glossary][gloss]
 * [Machine Learning at the Edge][edgeml]
+* [Data Collection][data_collection]
 * [Imbalanced Datasets][imbalance]
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
@@ -14,3 +15,4 @@
 [dtcv]: https://github.com/ofithcheallaigh/masters_project/wiki/Decision-Trees
 [data_intro]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis
 [data_initial]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Initial-Look
+[data_collection]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Capture
