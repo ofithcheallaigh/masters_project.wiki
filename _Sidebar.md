@@ -7,6 +7,7 @@
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
     * [Data Analysis: Initial Look][data_initial]
+* [CNNs][cnn]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
@@ -16,3 +17,4 @@
 [data_intro]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis
 [data_initial]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Initial-Look
 [data_collection]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Capture
+[cnn]: https://github.com/ofithcheallaigh/masters_project/wiki/Convolutional-Neural-Networks
