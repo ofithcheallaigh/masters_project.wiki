@@ -8,5 +8,5 @@ Neural networks were proposed by Warren McCulloch and Walter Pitts in 1944. McCu
 
 
 # References
-[1] http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf
+[1] http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf     
 [2] https://www.historyofinformation.com/detail.php?entryid=782 
