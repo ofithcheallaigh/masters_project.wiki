@@ -1,13 +1,15 @@
 # Contents
 * [Introduction][introduction]
 * [Glossary][gloss]
-* [Machine Learning at the Edge][edgeml]
+* [Background Information][background]
+    * [Machine Learning at the Edge][edgeml]
+    * [CNNs][cnn]
 * [Data Collection][data_collection]
 * [Imbalanced Datasets][imbalance]
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
     * [Data Analysis: Initial Look][data_initial]
-* [CNNs][cnn]
+
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
@@ -18,3 +20,4 @@
 [data_initial]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Initial-Look
 [data_collection]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Capture
 [cnn]: https://github.com/ofithcheallaigh/masters_project/wiki/Convolutional-Neural-Networks
+[background]: https://github.com/ofithcheallaigh/masters_project/wiki/Background-Information
