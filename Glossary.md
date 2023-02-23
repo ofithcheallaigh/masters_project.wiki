@@ -8,3 +8,4 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 | DT | Decision Tree |
 | IoT | Internet of Things |
 | ML | Machine Learning |
+| PC | Personal Computer |
