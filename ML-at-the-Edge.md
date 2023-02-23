@@ -15,11 +15,15 @@ When discussing the internet, computers, or IT systems, most people will have an
 
 On the face of it, all these devices are connected to the "internet". But most people tend to think of the internet as something "that comes out of the box in the corner" (i.e. the router) (direct quote from my mother, Irene). How are all these billions of devices connecting to networks and communication? They have connected to servers, and these are the serves which are often referred to as the "cloud".
 
+All of these devices are connected to a network, they are taking readings from their sensors, and sending that information across this network, to a location where it can be stored and processed.  From this perspective, these devices sit at the 'edge' of the network, and this is where the term edge devices comes from. 
+
+Sending information back to a central location to be processed, and then return the result of that processing can take time. Not a lot of time, in terms of how we humans work, but in terms of the timescales a computer works it, the lag in sending your information and getting the response can long. ![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png) `Need to get more details in timings.` This lag characteristic, more correctly called `latency` can be detrimental when the system requires a fast response. For example, it is not difficult to imagine a situation where a self-driving car needs to make a decision on whether or not the 'object' it has detected is a person crossing the road in front of it, and it needs to apply the brakes in an emergency stop. It would not do to have a system that needed to send the data collected off to a server, which had to process it so it could determine if the object was a human, and then send that results back to the computer on the vehicle, which then needs to react to that. By the time all that took place, it may be too late. And let's not even get into what could happen in a situation where there was a momentary loss of connection to the network!    
+
+Issues like this has pushed the need to remove that latency. This could be achieved by having faster connections and by increasing the compute speed on the server side. Another way is to remove the need for the server side to do the processing. In this situation, the system that collects the data also processes the data to get a result. 
+
 # Sources
 [1] https://www.businesswire.com/news/home/20211013005793/en/Global-Microcontroller-Market-Size-Share-Trends-Analysis-Report-2021-2028---ResearchAndMarkets.com       
-[2] https://iot-analytics.com/number-connected-iot-devices
+[2] https://iot-analytics.com/number-connected-iot-devices     
+[3] AI at the Edge (book): https://learning.oreilly.com/library/view/ai-at-the/9781098120191/     
 
-* https://www.fierceelectronics.com/electronics/what-edge-machine-learning
-* AI at the Edge (book): https://learning.oreilly.com/library/view/ai-at-the/9781098120191/
-* https://docs.edgeimpulse.com/docs/concepts/what-is-edge-machine-learning
 
