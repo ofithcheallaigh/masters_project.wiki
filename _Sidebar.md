@@ -5,6 +5,7 @@
     * [Machine Learning at the Edge][edgeml]
     * [CNNs][cnn]
 * [Data Collection][data_collection]
+    * [Ultrasonic Sensor][ultra]
 * [Imbalanced Datasets][imbalance]
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
@@ -21,3 +22,4 @@
 [data_collection]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Capture
 [cnn]: https://github.com/ofithcheallaigh/masters_project/wiki/Convolutional-Neural-Networks
 [background]: https://github.com/ofithcheallaigh/masters_project/wiki/Background-Information
+[ultra]: https://github.com/ofithcheallaigh/masters_project/wiki/Ultrasonic-Sensors
