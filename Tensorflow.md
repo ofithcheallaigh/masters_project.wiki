@@ -98,5 +98,5 @@ https://machinelearningmastery.com/softmax-activation-function-with-python/
 [2] https://www.tensorflow.org/guide/tensor    
 [3] https://learning.oreilly.com/library/view/tensorflow-2-pocket/9781492089179/ch01.html#keras_api     
 [4] https://towardsdatascience.com/why-rectified-linear-unit-relu-in-deep-learning-and-the-best-practice-to-use-it-with-tensorflow-e9880933b7ef     
-[5] https://mathworld.wolfram.com/MonotonicFunction.html
+[5] https://mathworld.wolfram.com/MonotonicFunction.html      
 [6] https://machinelearningmastery.com/softmax-activation-function-with-python/
