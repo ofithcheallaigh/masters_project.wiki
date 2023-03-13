@@ -41,7 +41,15 @@ The cube tensor can be visually represented as [2]:
     <img src="https://user-images.githubusercontent.com/11619696/224629929-695058af-ea77-40ba-82a1-6388e551dcdb.png" />
 </p>
 
-Oh course, higher rank tensors are not easily displayed.
+Oh course, higher rank tensors are not easily displayed, however, we can give some details on how they are constructed, using the rank 4 tensor as an example. One of the more important bits of information to grasp is the axes. If we create a rank 4 tensor as follows:
+```
+rank4Tensor = tf.zeros([7,3,2,5])
+```
+The axes will be:
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/11619696/224637657-ba3890fe-c409-4bfa-9218-e00702bce318.png" />
+</p>
+
 
 Tensors will typically contain floats, or integers, however it is not uncommon to see tensors containing complex numbers or strings. 
 
