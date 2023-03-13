@@ -36,9 +36,18 @@ The rank 0, rank 1 and rank 2 tensors can be visualised as:
   <img src="https://user-images.githubusercontent.com/11619696/224580626-cd2e1299-1ffd-46f4-86a9-7a579cb2e0e9.png" />
 </p> 
 
+The cube tensor can be visually represented as [2]:
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/11619696/224629929-695058af-ea77-40ba-82a1-6388e551dcdb.png" />
+</p>
+
+Oh course, higher rank tensors are not easily displayed.
+
+Tensors will typically contain floats, or integers, however it is not uncommon to see tensors containing complex numbers or strings. 
+
 
 # Keras
-`Keras`, again, is an open source deep learning framework. It is also referred to as a high-level API. When the term "high level" is used, it implies that the lower level there is a body of code, functions, classes and so on, which actually executes the computations required to generate a model. This lower-level of code will include `TensorFlow`, `Theano` and the Microsoft Cognitive Toolkit (`CNTK`) [2]. So, essentially, `Keras` allows an easier method to access the lower level functionality. 
+`Keras`, again, is an open source deep learning framework. It is also referred to as a high-level API. When the term "high level" is used, it implies that the lower level there is a body of code, functions, classes and so on, which actually executes the computations required to generate a model. This lower-level of code will include `TensorFlow`, `Theano` and the Microsoft Cognitive Toolkit (`CNTK`) [3]. So, essentially, `Keras` allows an easier method to access the lower level functionality. 
 
 ## Keras API
 The `Keras` functionality can be imported into Python as follows:
@@ -58,5 +67,6 @@ from keras import Sequential
 ```
 
 # Sources
-[1] https://www.tensorflow.org/api_docs/python/tf/dtypes 
-[2] https://learning.oreilly.com/library/view/tensorflow-2-pocket/9781492089179/ch01.html#keras_api 
+[1] https://www.tensorflow.org/api_docs/python/tf/dtypes     
+[2] https://www.tensorflow.org/guide/tensor    
+[3] https://learning.oreilly.com/library/view/tensorflow-2-pocket/9781492089179/ch01.html#keras_api     
