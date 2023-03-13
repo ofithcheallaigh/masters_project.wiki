@@ -57,6 +57,7 @@ Tensors will typically contain floats, or integers, however it is not uncommon t
 # Keras
 `Keras`, again, is an open source deep learning framework. It is also referred to as a high-level API. When the term "high level" is used, it implies that the lower level there is a body of code, functions, classes and so on, which actually executes the computations required to generate a model. This lower-level of code will include `TensorFlow`, `Theano` and the Microsoft Cognitive Toolkit (`CNTK`) [3]. So, essentially, `Keras` allows an easier method to access the lower level functionality. 
 
+
 ## Keras API
 The `Keras` functionality can be imported into Python as follows:
 ```
@@ -74,7 +75,28 @@ The `Sequential` model is a basic model which consists of a sequence of layers, 
 from keras import Sequential
 ```
 
+When using the `Sequential` model within `Keras`, there are a number of metrics we can use. A metric is a parameter, or a function, that can be used to evaluate the performance of a model. Metrics can have an impact on the performance of the models, and as such, care needs to be taken in their selection.
+
+#### Activation Functions
+Another important parameter is the activation function. Some of the most common are `relu`, `sigmoid` and `tanh`. The activation function is one of the most important parts a to deep learning model. It is what will determine the output of a model, the model's accuracy as well as how computationally efficient it is [4]. The `sigmoid` function is probably one of the best known activation functions, and can be seen in the plot below:
+
+<p align="center">
+ <img src="https://user-images.githubusercontent.com/11619696/224849328-3089160e-798c-4062-b82a-ba6ba10419f6.png" />
+</p>
+
+
+The `sigmoid` function is a mathematical function which has an 'S'-shaped curve, which is also known as the sigmoid-curve. The sigmoid function is monotonic, meaning that it is either entirely non-increasing or non-decreasing. A monotonic function's first derivative will does not change sign [5]. Anopther characteristic of the `sigmoid` function is that it is constrained by a pair of horizontal asymptotes as $x \rightarrow \infty$. The equation for the `sigmoid` function is:
+
+$$s(x) = \frac{1}{1+e^x}$$
+
+The `sigmoid` function is good to use in models where one needs a probability as the output, since probabilities exist between 0 and 1. There is a version of the `sigmoid` function called the `softmax` function, which is an activation function used in multi-class classification systems. The `softmax` activation function is, again, a mathematical function that transforms a vector of numbers (int, float etc.) into a vector of probabilities. This probability of each value is representative  of the relative size of the values in the vector [6]. 
+
+https://machinelearningmastery.com/softmax-activation-function-with-python/
+
 # Sources
 [1] https://www.tensorflow.org/api_docs/python/tf/dtypes     
 [2] https://www.tensorflow.org/guide/tensor    
 [3] https://learning.oreilly.com/library/view/tensorflow-2-pocket/9781492089179/ch01.html#keras_api     
+[4] https://towardsdatascience.com/why-rectified-linear-unit-relu-in-deep-learning-and-the-best-practice-to-use-it-with-tensorflow-e9880933b7ef     
+[5] https://mathworld.wolfram.com/MonotonicFunction.html
+[6] https://machinelearningmastery.com/softmax-activation-function-with-python/
