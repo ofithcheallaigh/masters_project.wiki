@@ -89,9 +89,9 @@ The `sigmoid` function is a mathematical function which has an 'S'-shaped curve,
 
 $$s(x) = \frac{1}{1+e^x}$$
 
-The `sigmoid` function is good to use in models where one needs a probability as the output, since probabilities exist between 0 and 1. There is a version of the `sigmoid` function called the `softmax` function, which is an activation function used in multi-class classification systems. The `softmax` activation function is, again, a mathematical function that transforms a vector of numbers (int, float etc.) into a vector of probabilities. This probability of each value is representative  of the relative size of the values in the vector [6]. 
+The `sigmoid` function is good to use in models where one needs a probability as the output, since probabilities exist between 0 and 1. There is a version of the `sigmoid` function called the `softmax` function, which is an activation function used in multi-class classification systems. The `softmax` activation function is, again, a mathematical function that transforms a vector of numbers (int, float etc.) into a vector of probabilities. This probability of each value is representative  of the relative size of the values in the vector [6]. The `softmax` activation function is best used in the output layer of a neural network that predicts a multinomial probability. It can be used on hidden layers, but that is less common.
 
-https://machinelearningmastery.com/softmax-activation-function-with-python/
+The `softmax` activation will output one value for each of node in the output layer. When carrying out a multi-class analysis, the target or response variable which holds the class labels must be encoded. In other words, if they are not already, they must be converted to an integer representing each class from 0 to N-1, where N is the number of classes. If there is categorical data, this needs to be One Hot Encoded.
 
 # Sources
 [1] https://www.tensorflow.org/api_docs/python/tf/dtypes     
