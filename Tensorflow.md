@@ -113,6 +113,9 @@ This type of function is also known as a ramp function, and for the electronics 
      width="400" 
      height="400"/>
 </p>
+
+
+
 # Sources
 [1] https://www.tensorflow.org/api_docs/python/tf/dtypes     
 [2] https://www.tensorflow.org/guide/tensor    
