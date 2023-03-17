@@ -1,3 +1,0 @@
-# Introduction
-As humans, we have always taken inspiration from the world around us. We seen the birds, and wondered if we could fly ourselves, and over time, humans figured out how to do it. The idea for Velcro came from the burrs George de Mestral found on himself and his dog after their walks. Robots and systems using swarm intelligence, which is a self-organising, decentralised system, took inspiration from things like ant and bee colonies. It is no surprise then that we find the inspiration for neural networks in nature also.
- 
