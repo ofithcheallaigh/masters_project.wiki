@@ -89,10 +89,30 @@ The `sigmoid` function is a mathematical function which has an 'S'-shaped curve,
 
 $$s(x) = \frac{1}{1+e^x}$$
 
-The `sigmoid` function is good to use in models where one needs a probability as the output, since probabilities exist between 0 and 1. There is a version of the `sigmoid` function called the `softmax` function, which is an activation function used in multi-class classification systems. The `softmax` activation function is, again, a mathematical function that transforms a vector of numbers (int, float etc.) into a vector of probabilities. This probability of each value is representative  of the relative size of the values in the vector [6]. The `softmax` activation function is best used in the output layer of a neural network that predicts a multinomial probability. It can be used on hidden layers, but that is less common.
+The `sigmoid` function is good to use in models where one needs a probability as the output, since probabilities exist between 0 and 1. There is a version of the `sigmoid` function called the `softmax` function, which is an activation function used in multi-class classification systems. The `softmax` activation function is, again, a mathematical function that transforms a vector of numbers (int, float etc.) into a vector of probabilities. This probability of each value is representative  of the relative size of the values in the vector [6]. The `softmax` activation function is best used in the output layer of a neural network that predicts a multinomial probability. It can be used on hidden layers, but that is less common. The `softmax` activation will output one value for each of node in the output layer. When carrying out a multi-class analysis, the target or response variable which holds the class labels must be encoded. In other words, if they are not already, they must be converted to an integer representing each class from 0 to N-1, where N is the number of classes. If there is categorical data, this needs to be One Hot Encoded.
 
-The `softmax` activation will output one value for each of node in the output layer. When carrying out a multi-class analysis, the target or response variable which holds the class labels must be encoded. In other words, if they are not already, they must be converted to an integer representing each class from 0 to N-1, where N is the number of classes. If there is categorical data, this needs to be One Hot Encoded.
+Another activation function is the `relu` function, often stylised to ReLU. This stands for Rectified Linear Unit, which is a linear function. The `relu` function is defined as:
 
+$$f(x) =
+                                     \begin{cases}
+                                       x, & \text{if}\ x>1 \\
+                                       1, & \text{otherwise}
+                                     \end{cases} \\ $$
+
+$$f^{'}(x) = 
+\begin{cases}
+1, & \text{if}\ x>0 \\
+0, & \text{if} x<0
+                                     \end{cases}$$
+
+where $x$ is the input to the neuron. 
+This type of function is also known as a ramp function, and for the electronics engineers out these, it can be thought of as similar to a half-wave rectifier. In very simple terms, we can say the the `relu` activation function is 0 for all negative inputs, but the output equals the input for all positive inputs. This is shown in the figure below:
+
+<p align="center">
+ <img src="https://user-images.githubusercontent.com/11619696/226066070-76f2f9b2-a98b-4476-9757-37dc2d623cb7.png"     
+     width="400" 
+     height="400"/>
+</p>
 # Sources
 [1] https://www.tensorflow.org/api_docs/python/tf/dtypes     
 [2] https://www.tensorflow.org/guide/tensor    
