@@ -78,7 +78,15 @@ from keras import Sequential
 When using the `Sequential` model within `Keras`, there are a number of metrics we can use. A metric is a parameter, or a function, that can be used to evaluate the performance of a model. Metrics can have an impact on the performance of the models, and as such, care needs to be taken in their selection.
 
 #### Activation Functions
-Another important parameter is the activation function. Some of the most common are `relu`, `sigmoid` and `tanh`. The activation function is one of the most important parts a to deep learning model. It is what will determine the output of a model, the model's accuracy as well as how computationally efficient it is [4]. The `sigmoid` function is probably one of the best known activation functions, and can be seen in the plot below:
+Another important parameter is the activation function. What is the purpose of interaction functions? Activation functions will impact two things:
+1. Interaction effects
+2. Non-linear effects     
+
+An interaction effect is where one variable, `var1`, effects a prediction which depends on another variable, `var2`. As an example, let's look at hypertension. An indicator of hypertension is a person's bodyweight. But someone may have a bodyweight which, alone would make a person think they are likely to have hypertension, but they could be relatively tall, in which case, their body weight would be normal. So in reality, a persons height also has an impact on their risk of hypertension, so we would have to say weight and height impact a risk of hypertension.
+
+Non-linearities can be seen if one plotted their prediction on one axis, and a variable
+
+Some of the most common are `relu`, `sigmoid` and `tanh`. The activation function is one of the most important parts a to deep learning model. It is what will determine the output of a model, the model's accuracy as well as how computationally efficient it is [4]. The `sigmoid` function is probably one of the best known activation functions, and can be seen in the plot below:
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/11619696/224849328-3089160e-798c-4062-b82a-ba6ba10419f6.png" />
@@ -114,6 +122,9 @@ This type of function is also known as a ramp function, and for the electronics 
      height="400"/>
 </p>
 
+The `relu` function is, it seems, quite a simple function, which raises the question of why it is so popular in DL models, and why is a very linear function good at accounting for non-linearities.  
+
+https://www.kaggle.com/code/dansbecker/rectified-linear-units-relu-in-deep-learning/notebook  
 
 
 # Sources
