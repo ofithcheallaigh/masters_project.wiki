@@ -16,5 +16,5 @@ But this was not to be, and artificial intelligence entered what is call the AI 
 # References
 [1] http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf     
 [2] https://www.historyofinformation.com/detail.php?entryid=782    
-[3] https://screenrant.com/times-the-jetsons-predicted-the-future/#14-robot-servants
+[3] https://screenrant.com/times-the-jetsons-predicted-the-future/#14-robot-servants     
 [x] https://towardsdatascience.com/mcculloch-pitts-model-5fdf65ac5dd1    
