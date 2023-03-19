@@ -13,8 +13,29 @@ These early succession led to the ideal that before long humans would be interac
 
 But this was not to be, and artificial intelligence entered what is call the AI winter which lasted from the late 1970s to the early 1990s. Of course, not all worked ended, but, with a few exceptions, there were not that many advancements. 
 
+In the most simple terms, neural networks are networks of neurons that we can use to make predictions, based on a good training data set, or make classifications, again, based on a good data set. A high level view of a neural network which contains an input layer, an output later and two hidden layers, shown below.   
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/11619696/226205033-0ff66514-1e63-48e8-9bdd-52805477bee5.png" />
+</p>
+
+The final layer, the output layer is the prediction layer. The arrows show how each layer is connected and also indicates the direction of travel of the data through the model [4].
+
+A perfectly reasonable question to ask at the start of trying to understand neural networks is: what is a neural network actually trying to do? To try and answer this question, we will scale back our model shown above to the following:
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/11619696/226207318-16e0d22e-8fef-4ae0-8198-253851a63510.png" />
+</p>
+
+This is a simple logistic regression, with one variable ($x$). The activation in the above system will be the `sigmoud` function, and the system above can be rewritten as the following equation:
+
+$$\text{sigmoid}(w1 \times X + B_{0}) = \text{Predicted Probability}$$
+
+In this system $X$ is the input, for a single feature that we give to the model so it can calculate a prediction. $w1$ is the estimated slope parameter of the logistic regression/ The $B_{0}$ parameter is the bias, which can be thought of as the intercept term for regression. The main idea here is that in a neural network, each neuron in the system has its own bias term. 
+
 # References
 [1] http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf     
 [2] https://www.historyofinformation.com/detail.php?entryid=782    
 [3] https://screenrant.com/times-the-jetsons-predicted-the-future/#14-robot-servants     
+[4] https://towardsdatascience.com/understanding-neural-networks-19020b758230     
 [x] https://towardsdatascience.com/mcculloch-pitts-model-5fdf65ac5dd1    
