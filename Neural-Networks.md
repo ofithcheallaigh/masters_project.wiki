@@ -31,7 +31,18 @@ This is a simple logistic regression, with one variable ($x$). The activation in
 
 $$\text{sigmoid}(w1 \times X + B_{0}) = \text{Predicted Probability}$$
 
-In this system $X$ is the input, for a single feature that we give to the model so it can calculate a prediction. $w1$ is the estimated slope parameter of the logistic regression/ The $B_{0}$ parameter is the bias, which can be thought of as the intercept term for regression. The main idea here is that in a neural network, each neuron in the system has its own bias term. 
+In this system $X$ is the input, for a single feature that we give to the model so it can calculate a prediction. $w1$ is the estimated slope parameter of the logistic regression/ The $B_{0}$ parameter is the bias, which can be thought of as the intercept term for regression. The main idea here is that in a neural network, each neuron in the system has its own bias term. As stated above, each neuron will have a `sigmoud` activation function, which is the function which gives a probability as the output. The $w1 \times X + B_{0}$ equation is applied to the `sigmoud` function which generates the probability output.     
+
+From this, we can start to see that weight, biases and the activation function are critical parts of a deep learning network. Complex neural networks can have multiple hidden layers, but the principle described above remains the same. The only difference in a larger model is that the number of weights, biases and activation functions increases. A larger system will be investigated further below.
+
+Let us look at a situation where 1 input is fed into 2 neurons with a `sigmoid` activation function. This is shown in the image below:
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/11619696/226215612-a05f08f8-dc91-4d3c-a77e-17b8375a94f5.png" />
+</p>
+
+The notation $W_{1,1}$ indicates a weight that lives in the connection between `input1` and `Neuron1`, and $W_{1,2}$ denotes an connection that lives between `input1` and `Neuron2` [4].
+
 
 # References
 [1] http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf     
