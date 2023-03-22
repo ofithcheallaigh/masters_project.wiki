@@ -78,6 +78,10 @@ from keras import Sequential
 When using the `Sequential` model within `Keras`, there are a number of metrics we can use. A metric is a parameter, or a function, that can be used to evaluate the performance of a model. Metrics can have an impact on the performance of the models, and as such, care needs to be taken in their selection.
 
 #### Activation Functions
+The activation function is one of the most important parts a to deep learning model. It is what will determine the output of a model, the model's accuracy as well as how computationally efficient it is [5].   
+
+The simplest activation function is a linear activation function. A linear activation function is one where no transform is applied to the input. This type of system is very easy to train, but it cannot learn complex systems. Linear activation functions will commonly be found in the output layer for networks that will predict a quantity, for example, in regression problems [4]. For this reason, non-linear activation functions are preferred, because they allow nodes to learn more complex features in the input data. Two common non-linear activation functions are the `sigmoid` function and the `hyperbolic tangent (tanh)` function, and well as the `relu` activation function. More on these later.
+
 Another important parameter is the activation function. What is the purpose of interaction functions? Activation functions will impact two things:
 1. Interaction effects
 2. Non-linear effects     
@@ -86,18 +90,21 @@ An interaction effect is where one variable, `var1`, effects a prediction which 
 
 Non-linearities can be seen if one plotted their prediction on one axis, and a variable
 
-Some of the most common are `relu`, `sigmoid` and `tanh`. The activation function is one of the most important parts a to deep learning model. It is what will determine the output of a model, the model's accuracy as well as how computationally efficient it is [4]. The `sigmoid` function is probably one of the best known activation functions, and can be seen in the plot below:
+The `sigmoid` function is probably one of the best known activation functions, and can be seen in the plot below:
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/11619696/224849328-3089160e-798c-4062-b82a-ba6ba10419f6.png" />
 </p>
 
 
-The `sigmoid` function is a mathematical function which has an 'S'-shaped curve, which is also known as the sigmoid-curve. The sigmoid function is monotonic, meaning that it is either entirely non-increasing or non-decreasing. A monotonic function's first derivative will does not change sign [5]. Anopther characteristic of the `sigmoid` function is that it is constrained by a pair of horizontal asymptotes as $x \rightarrow \infty$. The equation for the `sigmoid` function is:
+The `sigmoid` function is a mathematical function which has an 'S'-shaped curve, which is also known as the sigmoid-curve. The sigmoid function is monotonic, meaning that it is either entirely non-increasing or non-decreasing. A monotonic function's first derivative will does not change sign [6]. Anopther characteristic of the `sigmoid` function is that it is constrained by a pair of horizontal asymptotes as $x \rightarrow \infty$. The equation for the `sigmoid` function is:
 
 $$s(x) = \frac{1}{1+e^x}$$
 
-The `sigmoid` function is good to use in models where one needs a probability as the output, since probabilities exist between 0 and 1. There is a version of the `sigmoid` function called the `softmax` function, which is an activation function used in multi-class classification systems. The `softmax` activation function is, again, a mathematical function that transforms a vector of numbers (int, float etc.) into a vector of probabilities. This probability of each value is representative  of the relative size of the values in the vector [6]. The `softmax` activation function is best used in the output layer of a neural network that predicts a multinomial probability. It can be used on hidden layers, but that is less common. The `softmax` activation will output one value for each of node in the output layer. When carrying out a multi-class analysis, the target or response variable which holds the class labels must be encoded. In other words, if they are not already, they must be converted to an integer representing each class from 0 to N-1, where N is the number of classes. If there is categorical data, this needs to be One Hot Encoded.
+The `sigmoid` function is good to use in models where one needs a probability as the output, since probabilities exist between 0 and 1. There is a version of the `sigmoid` function called the `softmax` function, which is an activation function used in multi-class classification systems. The `softmax` activation function is, again, a mathematical function that transforms a vector of numbers (int, float etc.) into a vector of probabilities. This probability of each value is representative  of the relative size of the values in the vector [7]. The `softmax` activation function is best used in the output layer of a neural network that predicts a multinomial probability. It can be used on hidden layers, but that is less common. The `softmax` activation will output one value for each of node in the output layer. When carrying out a multi-class analysis, the target or response variable which holds the class labels must be encoded. In other words, if they are not already, they must be converted to an integer representing each class from 0 to N-1, where N is the number of classes. If there is categorical data, this needs to be One Hot Encoded.
+
+The `tanh` activation function is similar to the `sigmoid` function, but can offer better performance.     
+https://towardsdatascience.com/activation-functions-neural-networks-1cbd9f8d91d6    
 
 Another activation function is the `relu` function, often stylised to ReLU. This stands for Rectified Linear Unit, which is a linear function. The `relu` function is defined as:
 
@@ -130,7 +137,8 @@ https://www.kaggle.com/code/dansbecker/rectified-linear-units-relu-in-deep-learn
 # Sources
 [1] https://www.tensorflow.org/api_docs/python/tf/dtypes     
 [2] https://www.tensorflow.org/guide/tensor    
-[3] https://learning.oreilly.com/library/view/tensorflow-2-pocket/9781492089179/ch01.html#keras_api     
-[4] https://towardsdatascience.com/why-rectified-linear-unit-relu-in-deep-learning-and-the-best-practice-to-use-it-with-tensorflow-e9880933b7ef     
-[5] https://mathworld.wolfram.com/MonotonicFunction.html      
-[6] https://machinelearningmastery.com/softmax-activation-function-with-python/
+[3] https://learning.oreilly.com/library/view/tensorflow-2-pocket/9781492089179/ch01.html#keras_api  
+[4] https://machinelearningmastery.com/rectified-linear-activation-function-for-deep-learning-neural-networks/     
+[5] https://towardsdatascience.com/why-rectified-linear-unit-relu-in-deep-learning-and-the-best-practice-to-use-it-with-tensorflow-e9880933b7ef     
+[6] https://mathworld.wolfram.com/MonotonicFunction.html      
+[7] https://machinelearningmastery.com/softmax-activation-function-with-python/
