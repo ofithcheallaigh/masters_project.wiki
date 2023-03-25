@@ -23,10 +23,6 @@ The authors test their system on various processor platforms and their testing s
 This covers a very small section of the early work done on embedded machine learning systems, but it gives an idea on where efficiencies were sought, but it has to be said that while these efficiencies were sought, there is still a lot of work to be done. As is stated in [8] when looking at power consumption, the factors which can impact the power required to run a system can be impacted by elements such as the components used in the system, the algorithm selected and how it is distribution across the elements of the system on to elements such as data management, data transmission and data storage. The authors also make the point that none of these systems should be optimised as an individually component, rather the system as a whole should be optimised. The authors of this work are looking at the world of wearable devices in health care, but the statement holds true for all constrained devices. 
 
 # Sources
-[1] S. R. Department. “Internet of things (iot) connected devices installed base worldwide from 2015 to 2025.” (2016), [Online]. Available: https://www.statista.com/statistics/471264/iot-number-of-connected-devices-worldwide/ (accessed: 22.10.2022)     
-
-[2] K. Cao, Y. Liu, G. Meng, and Q. Sun, “An overview on edge computing research,” IEEE Access, vol. 8, pp. 85 714–85 728, 2020, ISSN: 21693536. DOI: 10.1109/ACCESS.2020.2991734.    
-
 [3] N. D. Lane, S. Bhattacharya, A. Mathur, P. Georgiev, C. Forlivesi, and F. Kawsar, “Squeezing deep learning into mobile and embedded devices,” Prevasive Computing, pp. 82–88, Jul. 2017. DOI: 10.1109/MPRV.2017.2940968. [Online]. Available: https://ieeexplore.ieee.org/abstract/document/7994570.
 
 [4] S. Han, J. Kang, H. Mao, et al., “Ese: Efficient speech recognition engine with sparse lstm on fpga,” Association for Computing Machinery, Inc, Feb. 2017, pp. 75–84, ISBN: 9781450343541. DOI: 10.1145/3020078.3021745. [Online]. Available: https://arxiv.org/pdf/1612.00694.pdf
