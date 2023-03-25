@@ -12,7 +12,12 @@ This review will cover a number of areas, starting with a review of edge computi
 ### Embedded System
 Embedded is quite a common term in the field of electronic engineering. An embedded device, or an embedded system is a computer that controls the electronics of many of today's modern devices. Embedded systems can be found in everything from mobile phones to modern cars to satellites which orbit the earth. These embedded systems are able to run software, which will will control the functions and ability of the system.
 
-Embedded systems are in more places that one may imagine, or it may be more accurate to say that there are more embedded chips in a single device than one may imagine. In 2020, more than 28 billion microcontrollers were shipped globally, and the trend is predicted to grow, with a focus on automation and AI devices `[9]`. Given how common these devices are, it is quite obvious that researching how best to transfer ML models to these systems is an important step.
+Embedded systems are in more places that one may imagine, or it may be more accurate to say that there are more embedded chips in a single device than one may imagine. In 2020, more than 28 billion microcontrollers were shipped globally, and the trend is predicted to grow, with a focus on automation and AI devices `[9]`. Given how common these devices are, it is quite obvious that researching how best to transfer ML models to these systems is an important step.     
+
+A microcontroller is a small computer on an integrated circuit (IC). The IC is sometimes referred to as a VLSI IC. A microcontroller will contain:
+- One or more central processing units (CPU)
+- Typically multiple types of onboard memory (Flash, EEPROM, RAM)
+- Input/Output peripherals
 
 ### Edge Computing
 The term 'edge' may still seem slightly unusual. How does edge relate to ML? The edge tends to be something that is located far away.
