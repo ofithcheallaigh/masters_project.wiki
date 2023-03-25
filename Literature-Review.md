@@ -2,8 +2,6 @@
 This page will be a literature review on the topic of Machine Learning and Deep Learning, and how they relate to the world of embedded systems, edge computing and ML/DL operating on constrained devices. This work relates to my MSc Research project, but it is mainly for my own use, and as such will not be included in the main research article submission, but may be added into the supporting material.
 
 # Introduction
-## Background
-
 
 # Literature Review
 This section will comprise the literature review for this project, which has a focus on embedded machine learning. It is not difficult to see a future where embedded machine learning or deep learning plays a central role in a number of systems and industries. This literature review aims to provide an overview of the state of the art, as well as context on where embedded ML/DL could be headed.
