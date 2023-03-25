@@ -19,6 +19,8 @@ A microcontroller is a small computer on an integrated circuit (IC). The IC is s
 - Typically multiple types of onboard memory (Flash, EEPROM, RAM)
 - Input/Output peripherals
 
+Typically, microcontrollers are embedded in systems, hence the term embedded systems. As an example, an entry level motorcar would typically have 15-20 microcontrollers, with high-end, luxury motorcars potentially having over 100 microcontrollers [10].
+
 ### Edge Computing
 The term 'edge' may still seem slightly unusual. How does edge relate to ML? The edge tends to be something that is located far away.
 
@@ -57,4 +59,6 @@ This covers a very small section of the early work done on embedded machine lear
 
 [8] M. S. Diab and E. Rodriguez-Villegas, “Embedded machine learning using microcontrollers in wearable and ambulatory systems for health and care applications: A review,” IEEE Access, vol. 10, pp. 98 450–98 474, 2022, ISSN: 21693536. DOI: 10.1109/ACCESS.2022.3206782.
 
-[9] https://www.businesswire.com/news/home/20211013005793/en/Global-Microcontroller-Market-Size-Share-Trends-Analysis-Report-2021-2028---ResearchAndMarkets.com 
+[9] https://www.businesswire.com/news/home/20211013005793/en/Global-Microcontroller-Market-Size-Share-Trends-Analysis-Report-2021-2028---ResearchAndMarkets.com     
+
+[10] https://www.financialexpress.com/auto/industry/semiconductors-your-car-is-a-computer-on-wheels-maruti-suzuki-cv-raman-electric-cars/2261989/    
