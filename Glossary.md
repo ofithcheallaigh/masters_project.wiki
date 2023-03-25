@@ -8,8 +8,10 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 | ANN | Artificial Neural Network |
 | API | Application Programming Interface |
 | DT | Decision Tree |
+| EEPROM | Electrically Erasable Programmable Read-Only Memory |
 | IC | Integrated Circuit |
 | IoT | Internet of Things |
 | ML | Machine Learning |
 | PC | Personal Computer |
+| ROM | Read Only Memory |
 | VLSI | Very Large Scale Integration |
