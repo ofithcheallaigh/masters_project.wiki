@@ -1,6 +1,7 @@
 # Contents
 * [Introduction][introduction]
 * [Glossary][gloss]
+* [Literature Review][litrev]
 * [Background Information][background]
     * [Machine Learning at the Edge][edgeml]
     * [CNNs][cnn]
@@ -23,3 +24,4 @@
 [cnn]: https://github.com/ofithcheallaigh/masters_project/wiki/Convolutional-Neural-Networks
 [background]: https://github.com/ofithcheallaigh/masters_project/wiki/Background-Information
 [ultra]: https://github.com/ofithcheallaigh/masters_project/wiki/Ultrasonic-Sensors
+[litrev]:https://github.com/ofithcheallaigh/masters_project/wiki/Literature-Review
