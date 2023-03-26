@@ -11,6 +11,7 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 | EEPROM | Electrically Erasable Programmable Read-Only Memory |
 | IC | Integrated Circuit |
 | IoT | Internet of Things |
+| MCU | Microcontroller Unit |
 | ML | Machine Learning |
 | PC | Personal Computer |
 | ROM | Read Only Memory |
