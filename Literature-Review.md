@@ -21,6 +21,8 @@ A microcontroller is a small computer on an integrated circuit (IC). The IC is s
 
 Typically, microcontrollers are embedded in systems, hence the term embedded systems. As an example, an entry level motorcar would typically have 15-20 microcontrollers, with high-end, luxury motorcars potentially having over 100 microcontrollers [10].
 
+As technology has progressed, microcontrollers came to be classified using the bit sizes as a way to distinguish the system performance. Typically MCUs are described as 8-, 16, or 32-bit systems, where the number of bits described the size of the registers. It also identifies the the available memory address. So, for an 8-bit system, there would be $2^{8} = 256$ available addresses, in a 16-bit system, there would be $2^{16} = 65536$ addresses, and in a 32-bit system there would be $2^{32} = 4,294,967,296$ addresses, which is over 4GB of memory. Another common classification for MCUs is their operating speeds. While values will vary for systems manufactured by different suppliers, typically 8-bit systems will have speeds in the low tens of megahertz, going all the way up to hundreds of megahertz for 32-bit systems. The deciding factor on which MCU is used for a particular job will be that application. For example, a simple application where the cost needs to be kept down could be covered by an 8-bit MCU, whereas a large, high performance system, which requires intensive mathematical operations would be better covered by a 32-bit MCU. 
+
 ### Edge Computing
 The term 'edge' may still seem slightly unusual. How does edge relate to ML? The edge tends to be something that is located far away.
 
