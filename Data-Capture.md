@@ -25,6 +25,13 @@ It is a reasonable thing to say that care, time and thought must be given to the
 <img src = "https://user-images.githubusercontent.com/11619696/228675953-40aad9dc-d36a-4d30-aca0-fa065762a6a3.png">
 </p>
 
+## System    
+We can see from the figure above that the `System` section has a number of questions which are trying to determine the best method which can be employed to collect the data. There is no real question that this will be a microcontroller of some description used with a sensor.
+
+### Microcontroller    
+As any electronics hobbyist or engineer will tell you, there is a wide range of microcontrollers on the market today      
+https://www.tensorflow.org/lite/microcontrollers
+
 <a name="grid-layout"/>    
 
 # Grid Layout
