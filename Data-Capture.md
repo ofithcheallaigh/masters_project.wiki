@@ -42,7 +42,8 @@ The data was collected using an Arduino Uno and two the HC-SR04 ultrasonic senso
 <img src = "https://user-images.githubusercontent.com/11619696/219598705-0c50ad55-56f3-4651-aa2e-22f323be8bb5.png" width="600" height="450">
 </p>
 
-<a name="ultrasonic-sensor/>
+
+<a name="ultrasonic-sensor"/>
 
 # Ultrasonic Sensor
 This section of the wiki will go into the operation of the ultrasonic sensor, which was part of the kit used to gather the data for this project.
