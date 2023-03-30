@@ -1,3 +1,20 @@
+# Contents
+* [Introduction](introduction)
+* [Glossary][gloss]
+* [Literature Review][litrev]
+* [Background Information][background]
+    * [Machine Learning at the Edge][edgeml]
+    * [CNNs][cnn]
+* [Data Collection][data_collection]
+    * [Ultrasonic Sensor][ultra]
+* [Imbalanced Datasets][imbalance]
+* [Decision Trees and Cross Validation][dtcv]
+* [Data Analysis][data_intro]
+    * [Data Analysis: Initial Look][data_initial]
+
+
+
+<a name="introduction"/>     
 # Introduction
 
 This page will review how the data for this project was captured.    
@@ -6,6 +23,7 @@ Data capture is an extremely important part of the project. In fact, it is _the_
 
 This section of the Wiki will detail the data collection process.
 
+<a name="data-collection"/>      
 # Data Collection
 It is a reasonable thing to say that care, time and thought must be given to the data collection process. The process has three main stages, which come under the headings `System`, `Objects` and `Format`. Each heading will have a number of sub-questions, which will need to be answered before data collection can start.
 
