@@ -3,7 +3,7 @@
 * [Data Collection](#data-collection)
 * [Grid Layout](#grid-layout)
 * [Ultrasonic Sensor](#ultrasonic-sensor)
-    * [How It Works](#how-it-works)
+    * [How Does the Ultrasonic Sensor Work](#how-it-works)
 
 <a name="introduction"/>  
    
