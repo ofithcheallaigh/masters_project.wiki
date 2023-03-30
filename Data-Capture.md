@@ -3,7 +3,8 @@
 * [Data Collection](#data-collection)
 * [Grid Layout](#grid-layout)
 
-<a name="introduction"/>     
+<a name="introduction"/>  
+   
 # Introduction
 
 This page will review how the data for this project was captured.    
