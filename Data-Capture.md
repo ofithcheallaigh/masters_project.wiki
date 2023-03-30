@@ -4,6 +4,7 @@
 * [Grid Layout](#grid-layout)
 * [Ultrasonic Sensor](#ultrasonic-sensor)
     * [How Does the Ultrasonic Sensor Work](#how-it-works)
+* [Sources](#sources)
 
 <a name="introduction"/>  
    
@@ -73,7 +74,9 @@ The ultrasonic sensor used in this project was the HC-SR04 [3]. The main feature
 
 The sensor requires certain inputs which are provided my a microcontroller, which for this project, during the data collection phase is the Arduino Uno. 
 
-# References
+<a name="sources"/>
+
+# Sources
 [1] https://www.arrow.com/en/research-and-events/articles/ultrasonic-sensors-how-they-work-and-how-to-use-them-with-arduino   
 [2] https://randomnerdtutorials.com/complete-guide-for-ultrasonic-sensor-hc-sr04/     
 [3] https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf
