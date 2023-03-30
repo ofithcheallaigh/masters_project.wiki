@@ -1,21 +1,9 @@
 # Contents
 * [Introduction](#introduction)
-* [Glossary][gloss]
-* [Literature Review][litrev]
-* [Background Information][background]
-    * [Machine Learning at the Edge][edgeml]
-    * [CNNs][cnn]
-* [Data Collection][data_collection]
-    * [Ultrasonic Sensor][ultra]
-* [Imbalanced Datasets][imbalance]
-* [Decision Trees and Cross Validation][dtcv]
-* [Data Analysis][data_intro]
-    * [Data Analysis: Initial Look][data_initial]
+* [Data Collection](#data-collection)
+* [Grid Layout](#grid-layout)
 
-
-
-<a name="introduction"/>  
-   
+<a name="introduction"/>     
 # Introduction
 
 This page will review how the data for this project was captured.    
@@ -33,7 +21,7 @@ It is a reasonable thing to say that care, time and thought must be given to the
 <img src = "https://user-images.githubusercontent.com/11619696/228675953-40aad9dc-d36a-4d30-aca0-fa065762a6a3.png">
 </p>
 
-
+<a name="grid-layout"/>    
 
 # Grid Layout
 Below is the grid layout used for data capture:
