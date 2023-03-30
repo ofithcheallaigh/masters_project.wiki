@@ -14,7 +14,8 @@
 
 
 
-<a name="introduction"/>     
+<a name="introduction"/>  
+   
 # Introduction
 
 This page will review how the data for this project was captured.    
@@ -23,7 +24,8 @@ Data capture is an extremely important part of the project. In fact, it is _the_
 
 This section of the Wiki will detail the data collection process.
 
-<a name="data-collection"/>      
+<a name="data-collection"/>    
+  
 # Data Collection
 It is a reasonable thing to say that care, time and thought must be given to the data collection process. The process has three main stages, which come under the headings `System`, `Objects` and `Format`. Each heading will have a number of sub-questions, which will need to be answered before data collection can start.
 
