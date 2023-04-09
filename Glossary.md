@@ -9,6 +9,7 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 | API | Application Programming Interface |
 | DT | Decision Tree |
 | EEPROM | Electrically Erasable Programmable Read-Only Memory |
+| TFL | TensorFlow Lite |
 | GPIO | General Purpose Input/Output |
 | IC | Integrated Circuit |
 | IMU | Inertial Measurement Unit | 
