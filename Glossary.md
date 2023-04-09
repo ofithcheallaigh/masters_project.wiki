@@ -10,6 +10,7 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 | DT | Decision Tree |
 | EEPROM | Electrically Erasable Programmable Read-Only Memory |
 | IC | Integrated Circuit |
+| IMU | Inertial Measurement Unit | 
 | IoT | Internet of Things |
 | MCU | Microcontroller Unit |
 | ML | Machine Learning |
