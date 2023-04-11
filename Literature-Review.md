@@ -78,10 +78,15 @@ The authors test their system on various processor platforms and their testing s
 
 This covers a very small section of the early work done on embedded machine learning systems, but it gives an idea on where efficiencies were sought, but it has to be said that while these efficiencies were sought, there is still a lot of work to be done. As is stated in [8] when looking at power consumption, the factors which can impact the power required to run a system can be impacted by elements such as the components used in the system, the algorithm selected and how it is distribution across the elements of the system on to elements such as data management, data transmission and data storage. The authors also make the point that none of these systems should be optimised as an individually component, rather the system as a whole should be optimised. The authors of this work are looking at the world of wearable devices in health care, but the statement holds true for all constrained devices.    
 
-### Review of Advancements in Embedded AI (![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png) `Might pick up from here`
+### Review of Advancements in Embedded AI (![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png) `Might pick up from here`)
 This section of the document aims to present information on the advancements made within embedded AI, or TinyML, before moving on to how some of these advancements have been implemented in actual devices and systems. 
 
+Within the field of AI, embedded systems are most closely associated with the the Internet of Things (IoT). While not all IoT systems require AI, it can be argued that all embedded AI systems fall under the IoT umbrella. Some people have started to refer to IoT systems that use AI as AIot, or the Artificial Intelligence of Things. On a personal note, this seems like a rather forced term, and not one I intend to use again; it is noted here for completeness. Instead, I prefer the term _AI enabled IoT_. 
 
+AI is employed on IoT devices for a number of reasons (discussed elsewhere in this Wiki). As the development and deployment of these systems have grown, our world has become more connected. But that is all these devices were capable of: connections. As the hardware capabilities of these IoT systems increase, researchers started to investigate the potential of deploying AI models on IoT devices, to allow the device to carry out some level of analysis, and either report back on that analysis, or carry out an action based on that analysis. 
+
+#### AI Enabled Iot Architectures
+A tri-tier architecture is discussed in [16]. This architecture contains an end-layer, and edge layer and a cloud-layer.
 
 
 
@@ -114,4 +119,6 @@ This section of the document aims to present information on the advancements mad
 
 [14] https://www.hackster.io/mjrobot/tinyml-motion-recognition-using-raspberry-pi-pico-6b6071     
 
-[15] https://docs.arduino.cc/hardware/nano-33-ble-sense     
+[15] https://docs.arduino.cc/hardware/nano-33-ble-sense  
+
+[16] S. Deng, H. Zhao, W. Fang, J. Yin, S. Dustdar and A. Y. Zomaya, "Edge Intelligence: The Confluence of Edge Computing and Artificial Intelligence," in IEEE Internet of Things Journal, vol. 7, no. 8, pp. 7457-7469, Aug. 2020, doi: 10.1109/JIOT.2020.2984887.  
