@@ -86,7 +86,14 @@ Within the field of AI, embedded systems are most closely associated with the th
 AI is employed on IoT devices for a number of reasons (discussed elsewhere in this Wiki). As the development and deployment of these systems have grown, our world has become more connected. But that is all these devices were capable of: connections. As the hardware capabilities of these IoT systems increase, researchers started to investigate the potential of deploying AI models on IoT devices, to allow the device to carry out some level of analysis, and either report back on that analysis, or carry out an action based on that analysis. 
 
 #### AI Enabled Iot Architectures
-A tri-tier architecture is discussed in [16]. This architecture contains an end-layer, and edge layer and a cloud-layer.
+A tri-tier architecture is discussed in [16]. The authors say this architecture is similar to that used for IoT systems which has four layers [17]:
+
+- A perception layer: sensor inputs
+- Transport layer: Wi-Fi, routing, Bluetooth
+- Processing layer: Data centres, web-services, cloud
+- Application layer: IoT devices, smart cars, etc.
+
+The authors in [16] propose a three-layer system which contains an: end layer, and edge layer and a cloud layer. In this system, the end-layer can be thought of as being similar to the perception layer in the IoT model. The perception layer can have a wide verity of sensors attached to it. In an AI enabled architecture, the end layer will also interact with the physical world via a range of sensors and actuators, however, it will also carry out computational tasks (such as data preprocessing, or AI activities [16]. This capability of preforming computational tasks at the end layer (i.e. on the device) can reduce the latency, the bandwidth and the cost involved in transmitting data, which would be higher in a more traditional IoT system, all of which will improve the system performance. 
 
 
 
@@ -122,3 +129,5 @@ A tri-tier architecture is discussed in [16]. This architecture contains an end-
 [15] https://docs.arduino.cc/hardware/nano-33-ble-sense  
 
 [16] S. Deng, H. Zhao, W. Fang, J. Yin, S. Dustdar and A. Y. Zomaya, "Edge Intelligence: The Confluence of Edge Computing and Artificial Intelligence," in IEEE Internet of Things Journal, vol. 7, no. 8, pp. 7457-7469, Aug. 2020, doi: 10.1109/JIOT.2020.2984887.  
+
+[17] A. Simmins, "Dgtl Infra," 13 11 2022. [Online]. Available: https://dgtlinfra.com/internet-of-things-iot-architecture/. [Accessed 11 4 2023]
