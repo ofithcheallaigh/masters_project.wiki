@@ -85,7 +85,7 @@ Within the field of AI, embedded systems are most closely associated with the th
 
 AI is employed on IoT devices for a number of reasons (discussed elsewhere in this Wiki). As the development and deployment of these systems have grown, our world has become more connected. But that is all these devices were capable of: connections. As the hardware capabilities of these IoT systems increase, researchers started to investigate the potential of deploying AI models on IoT devices, to allow the device to carry out some level of analysis, and either report back on that analysis, or carry out an action based on that analysis. 
 
-#### AI Enabled Iot Architectures
+#### AI Enabled IoT Architectures
 A tri-tier architecture is discussed in [16]. The authors say this architecture is similar to that used for IoT systems which has four layers [17]:
 
 - A perception layer: sensor inputs
@@ -93,9 +93,7 @@ A tri-tier architecture is discussed in [16]. The authors say this architecture 
 - Processing layer: Data centres, web-services, cloud
 - Application layer: IoT devices, smart cars, etc.
 
-The authors in [16] propose a three-layer system which contains an: end layer, and edge layer and a cloud layer. In this system, the end-layer can be thought of as being similar to the perception layer in the IoT model. The perception layer can have a wide verity of sensors attached to it. In an AI enabled architecture, the end layer will also interact with the physical world via a range of sensors and actuators, however, it will also carry out computational tasks (such as data preprocessing, or AI activities [16]. This capability of preforming computational tasks at the end layer (i.e. on the device) can reduce the latency, the bandwidth and the cost involved in transmitting data, which would be higher in a more traditional IoT system, all of which will improve the system performance. 
-
-
+The authors in [16] propose a three-layer system which contains an: end layer, and edge layer and a cloud layer. In this system, the end-layer can be thought of as being similar to the perception layer in the IoT model. The perception layer can have a wide verity of sensors attached to it. In an AI enabled architecture, the end layer will also interact with the physical world via a range of sensors and actuators, however, it will also carry out computational tasks, such as data preprocessing [16]. This capability of preforming computational tasks at the end layer (i.e. on the device) can reduce the latency, the bandwidth and the cost involved in transmitting data, which would be higher in a more traditional IoT system, all of which will improve the system performance. The next layer in this architecture is the edge layer. The edge layer can be thought of has having a series of nodes at the edges of this layer. The nodes at one side are responsible for receiving data from the perception layer. The data is then passed to the other side of the edge-layer where more involved computational tasks are carried out. This layer again offers benefits of reduced latency, as well as providing an always ready, or always on service without the need for a reliable Internet service. TinyML systems offer improved data security and privacy solutions, as no data is uploaded to a cloud service for processing. However, they also have lower computational power than cloud-based AI systems. The advantage of neural networks, and deep neural networks is their suitability for use within embedded systems. 
 
 # Sources      
 [1] S.R. Department. “Internet of things (iot) connected devices installed base worldwide from 2015 to 2025.” (2016), [Online]. Available: https://www.statista.com/statistics/471264/iot-number-of-connected-devices-worldwide/ (accessed: 22.10.2022)
