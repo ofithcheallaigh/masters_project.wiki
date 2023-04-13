@@ -3,7 +3,7 @@
 * [Glossary][gloss]
 * [Literature Review][litrev]
 * [Background Information][background]
-    * [Discussion on Hardware][hardware_software]
+    * [Discussion on Hardware and Software][hardware_software]
     * [Machine Learning at the Edge][edgeml]
     * [CNNs][cnn]
 * [Data Collection][data_collection]
