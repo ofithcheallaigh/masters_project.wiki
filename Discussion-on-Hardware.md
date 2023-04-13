@@ -1,7 +1,7 @@
 # Introduction
-This section of the Wiki aims to provide information on the hardware which can be used when working on edge AI. We will also discuss some of the factors that may influence the decision on the hardware a developer may choose to use. 
+This section of the Wiki aims to provide information on the hardware which can be used when working on edge AI. We will also discuss some of the factors that may influence the decision on the hardware a developer may choose to use. On a technical level, the idea behind edge hardware is that it is placed physically close to the data source, so any desktop computer or server could be used as an edge device, however, the environmental conditions tend not to allow these devices to be used - power consumption will be the major issue. This leads us to what we call edge devices. These edge devices, can come in a number of flours, one of which will be  edge devices designed for AI applications. 
 
-The end-device, or edge device, which is our main focus, would end to have an architecture similar to that presented below:
+The typical edge device architecture is shown below:
 
 <p align="center">
 <img src = "https://user-images.githubusercontent.com/11619696/231603486-c3a9f3b0-fdd5-4e8a-8b9d-50c3f085288c.png"/>
@@ -13,7 +13,14 @@ We have discussed a number of times how an MCU is a contained device. This prese
 
 Typically, a model could have to store information on various weights and biases, as well as data points and so on. Storing this information can take up large amounts of memory. This puts a particular onus on developers to reduce the memory resources required by the constrained device, while still ensuring the system can preform as expected. An MCU can have various types of memory, including Flash, EEPROM, SRAM, and DRAM. Each type of memory will have various pros and cons associated with it. The most obvious is how fast the system can carry out read and write requests. Some memory may also be volatile in nature, which means that it will lose the data stored in it if the system loses power. Another thing which will help with constrained memory will be model compression.      
 
-Another import
+There are many edge AI devices that have been designed with a specific use case, or area of use, in mind. For example, there is the Carol [2], which is a platform developed by Google for AI application in a production environment. The System on Module (SoM) device is a fully integrated system for accelerated ML applications (including CPU, GPU, Edge TPU, Wi-Fi, Bluetooth, and Secure Element. Then there is the Jetson Nano from NVIDIA [3], which is an AI computer for makers, learners, and developers [4]. As discussed in [4], the Jetson Nano allows for use of libraries and APIs for `TensorRT` and `cuDNN` which can be used for higher performance deep learning applications, `CUDA` for GPU accelerated applications, NVIDIA Container Runtime for containerised GPU accelerated applications, as well as APIs for sensor development or working with OpenVC. This, along with NVIDEA's other AI focused development kits are aimed at prototyping, before being put into production. A lot of the systems mentioned so far would fall into the mid- to high-end systems. There are also lower end systems which are still capable of carrying out AI applications. One example is the Beaglebone AI [5]. This systemk is built on Linux, and based around the Texas Instruments (TI) AM5729, with a TI C66x floating point DSP, with TI embedded vision engines (EVE) [6]. 
+
+
 
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
+[2] Google, "Carol," Google, January 2021. [Online]. Available: https://coral.ai/docs/som/datasheet/. [Accessed 13 4 2023].        
+[3] NVIDIA, "Jetson Nano Development Kit," NVIDIA, [Online]. Available: https://developer.nvidia.com/embedded/jetson-nano-developer-kit. [Accessed 13 4 23].       
+[4] NVIDIA, "Jetson Nano Development Kit User Guid," NVIDIA, 15 1 2020. [Online]. Available: https://developer.nvidia.com/embedded/dlc/Jetson_Nano_Developer_Kit_User_Guide. [Accessed 13 4 2023].    
+[5] BeagleBone, "BeagleBone AI 64," [Online]. Available: https://beagleboard.org/AI. [Accessed 13 4 23].        
+[6] T. Sipola, J. Alatalo, T. Kokkonen and M. Rantonen, "Artificial Intelligence in the IoT Era: A Review of Edge AI Hardware and Software," 2022 31st Conference of Open Innovations Association (FRUCT), Helsinki, Finland, 2022, pp. 320-331, doi: 10.23919/FRUCT54823.2022.9770931.         
