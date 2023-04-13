@@ -88,7 +88,7 @@ Within the field of AI, embedded systems are most closely associated with the th
 AI is employed on IoT devices for a number of reasons (discussed elsewhere in this Wiki). As the development and deployment of these systems have grown, our world has become more connected. But that is all these devices were capable of: connections. As the hardware capabilities of these IoT systems increase, researchers started to investigate the potential of deploying AI models on IoT devices, to allow the device to carry out some level of analysis, and either report back on that analysis, or carry out an action based on that analysis. 
 
 #### AI Enabled IoT Architectures
-A tri-tier architecture is discussed in [16]. The authors say this architecture is similar to that used for IoT systems which has four layers [17]:
+A tri-tier architecture is discussed in `[16]`. The authors say this architecture is similar to that used for IoT systems which has four layers `[17]`:
 
 - A perception layer: sensor inputs
 - Transport layer: Wi-Fi, routing, Bluetooth
