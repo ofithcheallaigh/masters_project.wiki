@@ -1,6 +1,8 @@
 # Introduction
 This section of the Wiki aims to provide information on the hardware which can be used when working on edge AI. We will also discuss some of the factors that may influence the decision on the hardware a developer may choose to use. On a technical level, the idea behind edge hardware is that it is placed physically close to the data source, so any desktop computer or server could be used as an edge device, however, the environmental conditions tend not to allow these devices to be used - power consumption will be the major issue. This leads us to what we call edge devices. These edge devices, can come in a number of flours, one of which will be  edge devices designed for AI applications. 
 
+This section will also provide a discussion on the software used for ML at the edge. Or, to be more precise, they software frameworks used (as opposed to the languages).
+
 The typical edge device architecture is shown below:
 
 <p align="center">
