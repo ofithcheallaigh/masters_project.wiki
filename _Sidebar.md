@@ -3,7 +3,7 @@
 * [Glossary][gloss]
 * [Literature Review][litrev]
 * [Background Information][background]
-    * [Discussion on Hardware][hardware]
+    * [Discussion on Hardware][hardware_software]
     * [Machine Learning at the Edge][edgeml]
     * [CNNs][cnn]
 * [Data Collection][data_collection]
@@ -26,4 +26,4 @@
 [background]: https://github.com/ofithcheallaigh/masters_project/wiki/Background-Information
 [ultra]: https://github.com/ofithcheallaigh/masters_project/wiki/Ultrasonic-Sensors
 [litrev]:https://github.com/ofithcheallaigh/masters_project/wiki/Literature-Review
-[hardware]:https://github.com/ofithcheallaigh/masters_project/wiki/Discussion-on-Hardware
+[hardware_software]:https://github.com/ofithcheallaigh/masters_project/wiki/Discussion-on-Hardware-and-Software
