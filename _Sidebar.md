@@ -5,7 +5,7 @@
 * [Background Information][background]
     * [Discussion on Hardware and Software][hardware_software]
     * [Machine Learning at the Edge][edgeml]
-    * [NN][nn]
+    * [Neural Networks][nn]
 * [Data Collection][data_collection]
     * [Ultrasonic Sensor][ultra]
 * [Imbalanced Datasets][imbalance]
