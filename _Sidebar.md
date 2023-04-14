@@ -5,7 +5,7 @@
 * [Background Information][background]
     * [Discussion on Hardware and Software][hardware_software]
     * [Machine Learning at the Edge][edgeml]
-    * [CNNs][cnn]
+    * [NN][nn]
 * [Data Collection][data_collection]
     * [Ultrasonic Sensor][ultra]
 * [Imbalanced Datasets][imbalance]
@@ -22,7 +22,7 @@
 [data_intro]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis
 [data_initial]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Initial-Look
 [data_collection]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Capture
-[cnn]: https://github.com/ofithcheallaigh/masters_project/wiki/Convolutional-Neural-Networks
+[nn]: https://github.com/ofithcheallaigh/masters_project/wiki/Neural-Networks
 [background]: https://github.com/ofithcheallaigh/masters_project/wiki/Background-Information
 [ultra]: https://github.com/ofithcheallaigh/masters_project/wiki/Ultrasonic-Sensors
 [litrev]:https://github.com/ofithcheallaigh/masters_project/wiki/Literature-Review
