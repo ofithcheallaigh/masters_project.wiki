@@ -49,9 +49,11 @@ Various optimisations can be applied to models to allow efficient operation with
 - Reduced memory usage: Using a smaller model will result in less RAM being used when the model is run. This will allow other more memory to be available for other elements of the application to use. This will typically result in better performance over all.
 - Reduced download size: A smaller model will need less time to download onto the end device. This is a benefit when a system might have a small window of time to receive a newly trained model.
 
-Another reason is **letency reduction**. In the context of EML, latency can be defined as the amount of time taken for the system to process a piece of data and make a decision based on that data. Optimisation can reduce the amount of computation needed to make this decision (or, to put it another way, reduce latency). Lower latency will also have the benefit of reducing power consumption. 
+Another reason is **latency reduction**. In the context of EML, latency can be defined as the amount of time taken for the system to process a piece of data and make a decision based on that data. Optimisation can reduce the amount of computation needed to make this decision (or, to put it another way, reduce latency). Lower latency will also have the benefit of reducing power consumption. 
 
-Then we have **accelerators**. One conequence of model optimisation is that it can impact the model accuracy, and this should be kept in mind during development. https://www.tensorflow.org/lite/performance/model_optimization      
+Then we have **accelerators**. One consequence of model optimisation is that it can impact the model accuracy, and this should be kept in mind during development. TFL offers tools such as Edge TPU, which can run inference extremely fast when using models which have been correctly optimised. Edge TPU is offered by Google, and is a purpose-built ASIC which has been designed specifically to run AI on edge devices, and allows for high-quality machine learning inferencing at the edge, and is based around the Carol development environment discussed above `[13]`.
+
+As discussed, optimisation has the potential to modify the accuracy of the model, and any developer must keep this in mind during the development process. The potential inaccuracies cannot be predicated, so a method of dealing with them cannot be developed and included as part of the TFL suite of tools. https://www.tensorflow.org/lite/performance/model_optimization      
 
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
@@ -66,3 +68,4 @@ Then we have **accelerators**. One conequence of model optimisation is that it c
 [10] TensorFlow Org, "TensorFlow Lite," 26 5 2022. [Online]. Available: https://www.tensorflow.org/lite/guide. [Accessed 14 4 2023].    
 [11] TensorFlow Org, "Model Optimisation," 20 10 2021. [Online]. Available: https://www.tensorflow.org/lite/performance/model_optimization. [Accessed 15 3 23].     
 [12] TensorFlow Org, "Model Optimization," [Online]. Available: https://www.tensorflow.org/model_optimization. [Accessed 9 4 23].         
+[13] Google, "Internet of Things - Edge TPU," [Online]. Available: https://cloud.google.com/edge-tpu/. [Accessed 16 4 2023].
