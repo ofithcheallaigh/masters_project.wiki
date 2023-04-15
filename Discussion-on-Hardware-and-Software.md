@@ -43,6 +43,9 @@ On the topic of multi-platform, TFL can be used to develop models that will work
 
 The ability to use multiple languages is a great advantage, but the ability to optimize the models is essential to the success of TFL. This will be discussed in the following section.
 
+#### Optimisation
+Various optimisations can be applied to models to allow efficient operation with the limited computational power and limited memory which is available on a contained device. In addition, some optimisation techniques allow for the use of specific hardware for accelerated inference [11].
+
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
 [2] Google, "Carol," Google, January 2021. [Online]. Available: https://coral.ai/docs/som/datasheet/. [Accessed 13 4 2023].        
@@ -54,3 +57,4 @@ The ability to use multiple languages is a great advantage, but the ability to o
 [8] Intel Corporation, "Intel FPGA AI Suite," [Online]. Available: https://www.intel.co.uk/content/www/uk/en/software/programmable/fpga-ai suite/overview.html. [Accessed 14 4 2023].     
 [9] Qualcomm, "AI is transforming everything. We are making AI ubiquitous.," [Online]. Available: https://www.qualcomm.com/research/artificial-intelligence. [Accessed 14 4 2023].     
 [10] TensorFlow Org, "TensorFlow Lite," 26 5 2022. [Online]. Available: https://www.tensorflow.org/lite/guide. [Accessed 14 4 2023].    
+[11] TensorFlow Org, "Model Optimisation," 20 10 2021. [Online]. Available: https://www.tensorflow.org/lite/performance/model_optimization. [Accessed 15 3 23].     
