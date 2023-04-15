@@ -37,7 +37,11 @@ Some of the key features of TensorFlow Lite include:
 - Multi-language options
 - High performance
 
-As discussed elsewhere, optimisation is very important when developing EML systems. TFL advances optimisation by dealing with a number of key constraints for embedded systems: latency, privacy, connectivity, size, and power consumption `[10]`.
+As discussed elsewhere, optimisation is very important when developing EML systems. TFL advances optimisation by dealing with a number of key constraints for embedded systems: latency, privacy, connectivity, size, and power consumption `[10]`. The reduced latency comes from the fact that there is no information going to the server to be processed, and then back to the device. TFL removes a lot of privacy issues which may traditionally have been present cloud-based ML tasks because no data will actually leave the device. Connectivity issues are side-stepped because the device does not need to connect to a network. Some systems may send information back to a cloud-based server, but this would become a non-critical task, in terms of timing. TFL can also reduce the size of any associated files, meaning they are more suitable for embedded applications. Power consumption is reduced through efficiencies in the interface, as well as the lack of network connection, since, typically, sending information tends to me a large drain on power. 
+
+On the topic of multi-platform, TFL can be used to develop models that will work on Android and iOS devices, as well as on microcontrollers and embedded Linux systems. In terms of languages, TFL has support for Python, Objective-C, C++, Java and Swift. 
+
+The ability to use multiple languages is a great advantage, but the ability to optimize the models is essential to the success of TFL. This will be discussed in the following section.
 
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
