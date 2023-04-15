@@ -29,7 +29,15 @@ The main tools or frameworks used in deep learning would be TensorFlow and its a
 While TensorFlow (with TensorFlow Lite) and PyTorch have been mentioned here, TensorFlow has been the main focus, because while PyTorch has PyTorch Mobile, it is aimed at mobile devices which run on either Android or iOS, whereas TensorFlow Lite can be used on embedded system `[6][10]`.
 
 #### TensorFlow Lite 
-[10]
+TensorFlow Lite (TLF) is a set of tools that have been designed and built to allow ob-board machine learning. It has been designed to help developers run models on embedded systems, as well as on mobile devices [10].
+
+Some of the key features of TensorFlow Lite include:
+- Optimisation
+- Multi-platform
+- Multi-language options
+- High performance
+
+As discussed elsewhere, optimisation is very important when developing EML systems. TFL advances optimisation by dealing with a number of key constraints for embedded systems: latency, privacy, connectivity, size, and power consumption `[10]`.
 
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
