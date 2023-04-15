@@ -29,7 +29,7 @@ The main tools or frameworks used in deep learning would be TensorFlow and its a
 While TensorFlow (with TensorFlow Lite) and PyTorch have been mentioned here, TensorFlow has been the main focus, because while PyTorch has PyTorch Mobile, it is aimed at mobile devices which run on either Android or iOS, whereas TensorFlow Lite can be used on embedded system `[6][10]`.
 
 #### TensorFlow Lite 
-TensorFlow Lite (TLF) is a set of tools that have been designed and built to allow ob-board machine learning. It has been designed to help developers run models on embedded systems, as well as on mobile devices [10].
+TensorFlow Lite (TLF) is a set of tools that have been designed and built to allow on-board machine learning. It has been designed to help developers run models on embedded systems, as well as on mobile devices `[10]`.
 
 Some of the key features of TensorFlow Lite include:
 - Optimisation
@@ -44,9 +44,14 @@ On the topic of multi-platform, TFL can be used to develop models that will work
 The ability to use multiple languages is a great advantage, but the ability to optimize the models is essential to the success of TFL. This will be discussed in the following section.
 
 #### Optimisation
-Various optimisations can be applied to models to allow efficient operation with the limited computational power and limited memory which is available on a contained device. In addition, some optimisation techniques allow for the use of specific hardware for accelerated inference [11]. TFL comes with a number of tools, within the `TensorFlow Model Optimization Toolkit` [12]. Models should be optimised for a number of reasons. One would be size reduction. There is no one single method to reduce a model - there are several ways this process can be achieved, but no matter the process, reducing the size of the model has a number of advantages:
+Various optimisations can be applied to models to allow efficient operation with the limited computational power and limited memory which is available on a contained device. In addition, some optimisation techniques allow for the use of specific hardware for accelerated inference `[11]`. TFL comes with a number of tools, within the `TensorFlow Model Optimization Toolkit`. Models should be optimised for a number of reasons '[12]'. One would be **size reduction**. There is no one single method to reduce a model - there are several ways this process can be achieved, but no matter the process, reducing the size of the model has a number of advantages:
 - Smaller storage size: A smaller size model will take up less memory on the end device. If we take the Arduino Nano as our target device, this MCU does not come with a lot of on-board memory, so reducing the model size is critical for deployment.
-- 
+- Reduced memory usage: Using a smaller model will result in less RAM being used when the model is run. This will allow other more memory to be available for other elements of the application to use. This will typically result in better performance over all.
+- Reduced download size: A smaller model will need less time to download onto the end device. This is a benefit when a system might have a small window of time to receive a newly trained model.
+
+Another reason is **letency reduction**. In the context of EML, latency can be defined as the amount of time taken for the system to process a piece of data and make a decision based on that data. Optimisation can reduce the amount of computation needed to make this decision (or, to put it another way, reduce latency). Lower latency will also have the benefit of reducing power consumption. 
+
+Then we have **accelerators**. One conequence of model optimisation is that it can impact the model accuracy, and this should be kept in mind during development. https://www.tensorflow.org/lite/performance/model_optimization      
 
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
