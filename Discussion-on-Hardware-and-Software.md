@@ -53,7 +53,18 @@ Another reason is **latency reduction**. In the context of EML, latency can be d
 
 Then we have **accelerators**. One consequence of model optimisation is that it can impact the model accuracy, and this should be kept in mind during development. TFL offers tools such as Edge TPU, which can run inference extremely fast when using models which have been correctly optimised. Edge TPU is offered by Google, and is a purpose-built ASIC which has been designed specifically to run AI on edge devices, and allows for high-quality machine learning inferencing at the edge, and is based around the Carol development environment discussed above `[13]`.
 
-As discussed, optimisation has the potential to modify the accuracy of the model, and any developer must keep this in mind during the development process. The potential inaccuracies cannot be predicated, so a method of dealing with them cannot be developed and included as part of the TFL suite of tools. https://www.tensorflow.org/lite/performance/model_optimization      
+As discussed, optimisation has the potential to modify the accuracy of the model, and any developer must keep this in mind during the development process. The potential inaccuracies cannot be predicated, so a method of dealing with them cannot be developed and included as part of the TFL suite of tools. 
+
+Depending on what works best for a given application, TFL offers a number of optimisation paths: quantisation, pruning, and clustering. The **quantisation** approach works my reducing the precision of the numbers used to represent the model parameters `[12]`. By default these are set to 32-bit floating point numbers. Reducing the precision of the numbers or parameters of the model means that less memory is required,  this in turn means an over all smaller model, which will result in faster computation. 
+
+From `[12]`, we can see the following  quantisation are techniques are:
+
+| Technique   | Data Requirements | Size Reduction | Accuracy  | Support Hardware |
+| ----------- | ----------------- |----------------|-----------|------------------|
+| Post training float 16 quantisation| None | Up to 50% | Insignificant accuracy loss | CPU, GPU |
+| Post training dynamic range quantisation | None | Up to 75% | Smallest accuracy loss | CPU, GPU (Android) |
+| Post training integer quantisation | Unlabelled representative sample | Up to 75% | Small accuracy loss | CPU, GPU (Android), EdgeTPU, Hexagon DSP |
+| Quantisation-aware training | Labelled training data | Up to 75% | Smallest accuracy loss | CPU, GPU (Android), EdgeTPU, Hexagon DSP |
 
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
