@@ -66,6 +66,10 @@ From `[12]`, we can see the following  quantisation are techniques are:
 | Post training integer quantisation | Unlabelled representative sample | Up to 75% | Small accuracy loss | CPU, GPU (Android), EdgeTPU, Hexagon DSP |
 | Quantisation-aware training | Labelled training data | Up to 75% | Smallest accuracy loss | CPU, GPU (Android), EdgeTPU, Hexagon DSP |
 
+Next is **pruning**. Pruning is an approach which removes parameters within the model which will have only a minor impact on the predication. A pruned model will take up the same size of memory, and will have the same latency, but it can be compressed more efficiently.
+
+Then finally there is **clustering**. Clustering works by grouping the weights of each layer into a predefined number of clusters, which allows for the centriod values for the weights belonging to each cluster. This means the number of unique weights is reduced, which also reduces the complexity. 
+
 # Sources
 [1] D. Situnayake and J. Plunkett, AI at the Edge, O'Reilly Media, Inc., 2023.     
 [2] Google, "Carol," Google, January 2021. [Online]. Available: https://coral.ai/docs/som/datasheet/. [Accessed 13 4 2023].        
