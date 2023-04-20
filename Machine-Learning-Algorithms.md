@@ -40,7 +40,9 @@ When looking at the Euclidean distance method, the distance between the chosen q
 ## What is the k?
 In the most simple terms, the `k` value in KNN is the number of neighbours we are interested in finding, for a given data point. If we select `k=1`, all points in the dataset will be assigned to the single class. Selecting `k=2` will split the dataset into two groups, and so on.
 
-One must be careful when setting a value for `k`, as wrong values can lead to overfitting or underfitting
+One must be careful when setting a value for `k`, as wrong values can lead to overfitting or underfitting. However, the figure picked for `k` will be depend on the data, however, some suggest that odd numbers of `k` are recommended to avoid coupling within the data. 
+
+The KNN algorithm as a number of advantages. First, it is called a "lazy" learning algorithm, meaning it does not require any training data to build a model, instead, as discussed, it stores all that training data, and uses that to make predictions. This means that KNN can be useful for smaller datasets. 
 
 # Sources
 [1] IBM, "What is the k-nearest neighbours algorithm?," [Online]. Available: https://www.ibm.com/uk-en/topics/knn. [Accessed 12 2 2023].      
