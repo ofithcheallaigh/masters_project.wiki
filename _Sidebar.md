@@ -6,6 +6,7 @@
 * [Background Information][background]
     * [Discussion on Hardware and Software][hardware_software]
     * [Machine Learning at the Edge][edgeml]
+    * [Machine Learning Algorithms][machlearnalgo]
     * [Neural Networks][nn]
 * [Data Collection][data_collection]
     * [Ultrasonic Sensor][ultra]
@@ -29,3 +30,4 @@
 [litrev]:https://github.com/ofithcheallaigh/masters_project/wiki/Literature-Review
 [hardware_software]:https://github.com/ofithcheallaigh/masters_project/wiki/Discussion-on-Hardware-and-Software
 [expla]:https://github.com/ofithcheallaigh/masters_project/wiki/Explanation-of-Terms
+[Machlearnalgo]:https://github.com/ofithcheallaigh/masters_project/wiki/Machine-Learning-Algorithms
