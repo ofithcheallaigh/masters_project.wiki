@@ -5,6 +5,6 @@ This section of the document aims to provide a brief explanation of some of the 
 | Term      | Explanation |
 | ----------- | ----------- |
 | Latency     | The time an embedded system takes to receive data, process it, and generate a response |
-| Regression  | A supervised learning technique that uses historical data as input to predict a new or continuous value |
 | Overfitting | Occurs when a model starts to fit the noise in the data, rather than the underlying pattern |
+| Regression  | A supervised learning technique that uses historical data as input to predict a new or continuous value |
 | Underfitting | Occurs when the model is not sufficient to capture the underlying pattern in the data |
