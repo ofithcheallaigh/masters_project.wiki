@@ -14,9 +14,17 @@ When looking at classification problems, each class is assigned a label, and the
 The high-level steps foe the KNN algorithm can be described as:
 - Decide on the value of k: k is a hyperparameter. which is picked by the user. This will be discussed more below.
 - Calculate the distance between each training data point and the input data point
-- Sort the distances of the training examples to the input data point
-- Select the k training examples that are closest to the input data point
+- Sort the distances of the training examples to the input data point. The training data that are closest to the new data will go to the top of the list
+- Select the k data points that are closest to the input data point
 - Use the labels from of the k-nearest neighbours to predict the label of the new data point 
+
+The main steps listed above are shown in the diagram below [1]:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/11619696/233284237-6bc5d015-9fc3-4a36-a0d9-69d2057082a4.png" />
+</p>
+
+
 
 ## Distances
 The goal of KNN is to determine the group of neighbours, to do this, the algorithm needs to determine distances. The process starts with a query point. The distance from a query point to its neighbours is determined. The distance is calculated using one of a number of possible distance measurement option. A popular one would be the Euclidean distance method, which uses the following equation:
@@ -30,7 +38,9 @@ Other methods include Manhattan, Minkowski, and Hamming distances.
 When looking at the Euclidean distance method, the distance between the chosen query point and the surrounding data points is calculated, and it is these distances which are used to form what are called decision boundaries. The decision boundaries are what separate the data points into various regions. 
 
 ## What is the k?
-In the most simple terms, the `k` value in KNN is the number of neighbours 
+In the most simple terms, the `k` value in KNN is the number of neighbours we are interested in finding, for a given data point. If we select `k=1`, all points in the dataset will be assigned to the single class. Selecting `k=2` will split the dataset into two groups, and so on.
+
+One must be careful when setting a value for `k`, as wrong values can lead to overfitting or underfitting
 
 # Sources
 [1] IBM, "What is the k-nearest neighbours algorithm?," [Online]. Available: https://www.ibm.com/uk-en/topics/knn. [Accessed 12 2 2023].      
