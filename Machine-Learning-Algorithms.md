@@ -51,8 +51,18 @@ One must be careful when setting a value for `k`, as wrong values can lead to ov
 
 The KNN algorithm has several advantages. First, it is called a "lazy" learning algorithm, meaning it does not require any training data to build a model, instead, as discussed, it stores all that training data, and uses that to make predictions. This means that KNN can be useful for smaller datasets. 
 
+## Algorithm Pseudocode
+Below is the pseudocode for the KNN algorithm [3]:
+1. Calculate $d(x,y)$ for `y=1,2,..., n`
+2. Arrange the calculated `n` distances in a non-decreasing order
+3. Choose a positive integer for `k`, and take the first `k` distance
+4. Find the `k`-points corresponding to the `k`-distances
+5. Let `k_y` denote the number of elements which are members of the `y^th` class
+6. If $k_y > k_j \forall k \neq j$
+
 # Sources
 [1] IBM, "What is the k-nearest neighbours algorithm?," [Online]. Available: https://www.ibm.com/uk-en/topics/knn. [Accessed 12 2 2023].      
 [2] C. Albon, Machine Learning with Python Cookbook, O'Reilly Media, Inc., 2018.  
+[3] R. Saxena, "Dataaspirant," 23 12 2016. [Online]. Available: https://dataaspirant.com/k-nearest-neighbor-classifier-intro/. [Accessed 21 4 2023].     
 
 [x] https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf 
