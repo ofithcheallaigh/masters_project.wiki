@@ -1,7 +1,7 @@
 # Introduction
-This section of the wiki will provide information on the various algorithms used while carrying out initial data analysis. Each algorithm will be described in its section. 
+This section of the wiki will provide information on the various algorithms used while carrying out initial data analysis. Each algorithm will be described in its section.      
 
-#k-Nearest Neighbors
+# k-Nearest Neighbors     
 The k-nearest neighbours algorithm is also referred to as `K-NN` or `kNN`. 
 
 `KNN` is a non-parametric, supervised learning classifier, which uses proximity to make classifications or predictions around the grouping of an individual data point. The `KNN` algorithm can be used for regression tasks, it is prominently used for classification `[1]` (and this is the context in which we will examine it). The K-Nearest Neighbours algorithm is one of the simplest, but most commonly used classifiers used in supervised learning `[2]`.
@@ -47,12 +47,12 @@ When looking at the Euclidean distance method, the distance between the chosen q
 ## What is the k?
 In the most simple terms, the `k` value in KNN is the number of neighbours we are interested in finding, for a given data point. If we select `k=1`, all points in the dataset will be assigned to a single class. Selecting `k=2` will split the dataset into two groups, and so on.
 
-One must be careful when setting a value for `k`, as wrong values can lead to overfitting or underfitting. However, the figure picked for `k` will depend on the data, however, some suggest that odd numbers of `k` are recommended to avoid coupling within the data. 
+One must be careful when setting a value for `k`, as wrong values can lead to over-fitting or under-fitting. However, the figure picked for `k` will depend on the data, however, some suggest that odd numbers of `k` are recommended to avoid coupling within the data. 
 
 The KNN algorithm has several advantages. First, it is called a "lazy" learning algorithm, meaning it does not require any training data to build a model, instead, as discussed, it stores all that training data, and uses that to make predictions. This means that KNN can be useful for smaller datasets. 
 
-## Algorithm Pseudocode
-Below is the pseudocode for the KNN algorithm [3]:
+## Algorithm Pseudo-code
+Below is the pseudo-code for the KNN algorithm [3]:
 1. Calculate $d(x,y)$ for `y=1,2,..., n`
 2. Arrange the calculated `n` distances in a non-decreasing order
 3. Choose a positive integer for `k`, and take the first `k` distance
@@ -60,9 +60,87 @@ Below is the pseudocode for the KNN algorithm [3]:
 5. Let `k_y` denote the number of elements which are members of the `y^th` class
 6. If $k_y > k_j \forall k \neq j$
 
+# Decision Trees
+Decision trees are a powerful machine learning algorithm which can perform both classification and regression tasks and can be capable of fitting large, complex datasets. 
+
+Classification tasks can be broken into two steps: learning and prediction. In the learning step, the model is developed based on a provided dataset. In the prediction step, the trained model is used to make predictions on new data. Decision trees work by learning **decision rules** from prior data. These rules are then used to predict the class or value of a new data point [4].
+
+As one might expect, when discussing decision trees, there are a lot of tree-related terminologies. Some common terms used when discussing decision trees can be found in the [Explanation of Terms](https://github.com/ofithcheallaigh/masters_project/wiki/Explanation-of-Terms) section.
+
+When predicting a class label we start with the **root* of the tree. The algorithm works by recursively splitting the data into subsets. This split is carried out based on the most significant feature at each node of the tree. Each split can be thought of as a new branch. The most significant feature is the one which best splits the data into two groups. This idea is shown below:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/11619696/233803474-e2b6c8cc-d491-4bf5-94a5-5f6f082d55de.png" width="80%" height="80%" />
+</p>
+
+Decision trees themselves can be split into two groups:
+- Categorical variable decision trees
+- Continuous variable decision trees
+
+We can see that the type of decision tree needed for a task is based on the type of target variable. 
+
+## Advantages and Disadvantages
+Decision trees have several advantages, which include [5]:
+- Simple to understand and interpret
+- Can be visualised
+- Requires little data preparation (i.e. normalisation, dummy variables etc.)
+- Can use both numerical and categorical data
+- Can be used for multi-output problems
+- Models can be validated using statistical tests and analysis
+
+Some disadvantages would include [5]:
+- Trees can become overly complex, which do not generalise well (i.e. over-fitting)
+- Decision trees can be unstable, meaning that small changes in data can result in completely different trees
+- Some problems are not suited to analysis by decision trees
+- Decision tree learners can create biased trees if some classes within the dataset are dominant. For this reason, it is important to balance the datasets.
+
+## Making predictions
+To try and understand how the decision tree algorithm makes predictions. We will use an example where we will use the weather conditions to decide if kids should go out and play. To do this, we will use weather data gathered from the previous ten days, which contains information on the weather type (sunny, raining etc,), the temperature, the humidity, and the wind conditions. Finally, information was gathered on whether the kids went out to play. The decision tree for this could look something like this:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/11619696/233810518-5dc7fef3-1372-49ff-880a-a11a9b6e2e1e.png"  width="80%" height="80%" />
+</p>
+
+There are two important factors which must be considered when working with decision trees: entropy and information gain. These factors come into play when considering how to split the data.
+
+Entropy is, in its simplest terms, a measure of the amount of disorder in a given dataset. We can get a better understanding of this if we imagine a dataset for the toy problem discussed above. One factor that was considered was if it was sunny or not. We can imagine this dataset could look like this:
+
+<div align="center">
+
+| Sunny |
+|-------|
+|   1   |
+|   0   |
+|   1   |
+|   0   |
+|   1   |
+|   1   |
+|   1   |
+|   1   |
+|   0   |
+|   1   |
+
+</div>
+where `1` indicates a sunny day, and `0` indicates a non-sunny day.
+
+We can see that there were 7 sunny days, and 3 non-sunny days. One way to describe this data would be to say that about $\frac{2}{3}$ of the days were sunny. We could also say about $\frac{1}{3}$ of the days were not sunny. Entropy allows us to be more accurate.
+
+If we had a dataset where half the data was `1` and half was `0`, we would have an entropy value of `1`. If the data indicated every day was sunny (or every day was not sunny), we would have an entropy value of `0`.
+
+We can use the Shannon entropy equation, given below, to determine the entropy value:
+
+```math
+H(x) = -\sum_{i=1}^{n} [P(x_i) \cdot {log}_b P(x_i)]
+```
+
+
+
 # Sources
 [1] IBM, "What is the k-nearest neighbours algorithm?," [Online]. Available: https://www.ibm.com/uk-en/topics/knn. [Accessed 12 2 2023].      
 [2] C. Albon, Machine Learning with Python Cookbook, O'Reilly Media, Inc., 2018.  
-[3] R. Saxena, "Dataaspirant," 23 12 2016. [Online]. Available: https://dataaspirant.com/k-nearest-neighbor-classifier-intro/. [Accessed 21 4 2023].     
+[3] R. Saxena, "Dataaspirant," 23 12 2016. [Online]. Available: https://dataaspirant.com/k-nearest-neighbor-classifier-intro/. [Accessed 21 4 2023].    
+[4] N. S. Chauhan, "Decision Tree Algorithm, Explained," KD Nuggets, 9 2 2022. [Online]. Available: https://www.kdnuggets.com/2020/01/decision-tree-algorithm-explained.html. [Accessed 22 4 223].         
+[5] Scikit-Learn, "1.10 Decision Trees," [Online]. Available: https://scikit-learn.org/stable/modules/tree.html. [Accessed 22 4 2023].
+ 
 
 [x] https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf 
