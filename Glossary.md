@@ -1,4 +1,4 @@
-This page aims to provide as comprehensive a list on terms and abbreviations used throughout this wiki.
+This page aims to provide comprehensive a list of terms and abbreviations used throughout this wiki.
 
 
 ***
@@ -12,6 +12,7 @@ This page aims to provide as comprehensive a list on terms and abbreviations use
 | TFL | TensorFlow Lite |
 | GPIO | General Purpose Input/Output |
 | IC | Integrated Circuit |
+| IG | Information Gain |
 | IMU | Inertial Measurement Unit | 
 | IoT | Internet of Things |
 | MCU | Microcontroller Unit |
