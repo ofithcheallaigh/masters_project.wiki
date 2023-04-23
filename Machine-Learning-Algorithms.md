@@ -101,6 +101,8 @@ To try and understand how the decision tree algorithm makes predictions. We will
 <img src="https://user-images.githubusercontent.com/11619696/233810518-5dc7fef3-1372-49ff-880a-a11a9b6e2e1e.png"  width="80%" height="80%" />
 </p>
 
+As one would expect, we start from the first node, where we have to make a decision. This will create a split, sometimes called the decision boundary. The decision boundary is determined through an analysis process where all possible decision boundaries within the dataset are tested and the one which minimises the Gini impurity of the two split datasets is chosen. 
+
 There are two important factors which must be considered when working with decision trees: entropy and information gain. These factors come into play when considering how to split the data.
 
 Entropy is, in its simplest terms, a measure of the amount of disorder in a given dataset. We can get a better understanding of this if we imagine a dataset for the toy problem discussed above. One factor that was considered was if it was sunny or not. We can imagine this dataset could look like this:
@@ -147,15 +149,26 @@ From the calculation above, we are getting a bit less than 1-bit of information,
 
 The use of entropy allows us to make decisions on what paths to follow in decision trees and where to make splits because the goal is to lower the entropy value of the target. 
 
-![#ff0000](https://placehold.co/15x15/c5f015/c5f015.png)`More work needs to be added to the explanation of entropy - it isn't too clear`.
+![#ff0000](https://placehold.co/15x15/ff0000/ff0000.png)`More work needs to be added to the explanation of entropy - it isn't too clear`.
 
+Information gain is a statistical property that measures how well a given attribute separates the training examples according to the target classification [4]. Coupling this with entropy, we can say that when working with decision trees, we want attributes with a high information gain value and a low entropy value. 
+
+A very simple IG equation is:
+
+```math
+\text{Information Gain} = \text{Entropy}(Parent) - \text{Entropy}(Children)
+```
+Where the $Parent$ is the entropy before splitting, and the $Children$ is the entropy after splitting. 
+
+Information gain determines the reduction in uncertainty once the dataset has been split around a particular feature or attribute. As the information gain increases, and therefore entropy decreases, the related feature is more helpful to the classification process -- the feature with the highest information gain is the best feature on which to make a split [6].
 
 # Sources
 [1] IBM, "What is the k-nearest neighbours algorithm?," [Online]. Available: https://www.ibm.com/uk-en/topics/knn. [Accessed 12 2 2023].      
 [2] C. Albon, Machine Learning with Python Cookbook, O'Reilly Media, Inc., 2018.  
 [3] R. Saxena, "Dataaspirant," 23 12 2016. [Online]. Available: https://dataaspirant.com/k-nearest-neighbor-classifier-intro/. [Accessed 21 4 2023].    
 [4] N. S. Chauhan, "Decision Tree Algorithm, Explained," KD Nuggets, 9 2 2022. [Online]. Available: https://www.kdnuggets.com/2020/01/decision-tree-algorithm-explained.html. [Accessed 22 4 223].         
-[5] Scikit-Learn, "1.10 Decision Trees," [Online]. Available: https://scikit-learn.org/stable/modules/tree.html. [Accessed 22 4 2023].
+[5] Scikit-Learn, "1.10 Decision Trees," [Online]. Available: https://scikit-learn.org/stable/modules/tree.html. [Accessed 22 4 2023].     
+[6] N. Tyagi, "What is Information Gain and Gini Index in Decision Trees?," Analytic Steps, 22 3 2021. [Online]. Available: https://www.analyticssteps.com/blogs/what-gini-index-and-information-gain-decision-trees. [Accessed 23 4 2023].     
  
 
 [x] https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf 
