@@ -171,6 +171,6 @@ Information gain determines the reduction in uncertainty once the dataset has be
 [6] N. Tyagi, "What is Information Gain and Gini Index in Decision Trees?," Analytic Steps, 22 3 2021. [Online]. Available: https://www.analyticssteps.com/blogs/what-gini-index-and-information-gain-decision-trees. [Accessed 23 4 2023].     
  
 
-[x] https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf 
+[x] https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf       
 [x] https://towardsdatascience.com/understanding-decision-trees-once-and-for-all-2d891b1be579   
 [x] https://www.kdnuggets.com/2020/01/decision-tree-algorithm-explained.html         
