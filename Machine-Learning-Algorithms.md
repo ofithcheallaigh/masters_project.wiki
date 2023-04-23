@@ -172,3 +172,4 @@ Information gain determines the reduction in uncertainty once the dataset has be
  
 
 [x] https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf 
+[x] https://towardsdatascience.com/understanding-decision-trees-once-and-for-all-2d891b1be579     
