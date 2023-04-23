@@ -107,7 +107,7 @@ Entropy is, in its simplest terms, a measure of the amount of disorder in a give
 
 <div align="center">
 
-| Sunny |
+| Weather |
 |-------|
 |   1   |
 |   0   |
@@ -133,6 +133,21 @@ We can use the Shannon entropy equation, given below, to determine the entropy v
 H(x) = -\sum_{i=1}^{n} [P(x_i) \cdot {log}_b P(x_i)]
 ```
 
+We know that the probability of having a sunny day is $\frac{7}{10}$, and the probability of a rainy day is $\frac{3}{10}$. With this in mind, the above equation can be rewritten to:
+
+```math
+\frac{7}{10} \cdot log_2 \frac{7}{10} + \frac{3}{10} \cdot log_2 \frac{3}{10}
+```
+
+This get's us an entropy value of $0.88129$. But, what does this figure mean? First, we need to understand that the data we are using, `1's` and `0's`, can be thought of as bits. In this situation, a `1` is "information" and a `0` is "no information", so entropy is information.
+
+But how does information progress? Imagine we are asked to flip a coin. We are also told the coin is rigged and every time we flip the coin, it will be heads. In this situation, entropy is `0`, because we know the outcome, there is no new information. However, if the coin is not rigged, there is a 50-50 chance we will get a heads. So we have new information. 
+
+From the calculation above, we are getting a bit less than 1-bit of information, we are getting 0.88129 bits of information. This is because there are more `1's` in our data than `0's`. We also know that the chances of it being a sunny day are greater than it is a rainy day.
+
+The use of entropy allows us to make decisions on what paths to follow in decision trees and where to make splits because the goal is to lower the entropy value of the target. 
+
+![#ff0000](https://placehold.co/15x15/c5f015/c5f015.png)`More work needs to be added to the explanation of entropy - it isn't too clear`.
 
 
 # Sources
