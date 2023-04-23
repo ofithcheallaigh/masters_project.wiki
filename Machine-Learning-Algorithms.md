@@ -103,6 +103,15 @@ To try and understand how the decision tree algorithm makes predictions. We will
 
 As one would expect, we start from the first node, where we have to make a decision. This will create a split, sometimes called the decision boundary. The decision boundary is determined through an analysis process where all possible decision boundaries within the dataset are tested and the one which minimises the Gini impurity of the two split datasets is chosen. 
 
+Gini impurity is a measure of the probability of a randomly chosen element in the dataset being incorrectly classified. This can be described as a measure of how pure the node is. In this context, a pure node would be one where all the data is correctly classified (i.e. they belong to the same class). A dataset with a low Gini impurity is purer than a dataset with a high Gini impurity. The equation for the Gini impurity is:
+
+```math
+\text{Gini} = 1 - \sum_{i=1}^{c}(p_i)^2
+```
+where $c$ is the number of classes, $p(i)$ is the probability of picking a data point with class $i$.    
+
+Once the Gini impurity has been calculated for all features, and the lowest Gini impurity has been found, the split can be made. This process will continue in an iterative fashion until the process is completed, or, a stop condition has been met (for example, a condition which stops the tree from going past a certain depth `[7]`.
+
 There are two important factors which must be considered when working with decision trees: entropy and information gain. These factors come into play when considering how to split the data.
 
 Entropy is, in its simplest terms, a measure of the amount of disorder in a given dataset. We can get a better understanding of this if we imagine a dataset for the toy problem discussed above. One factor that was considered was if it was sunny or not. We can imagine this dataset could look like this:
@@ -168,9 +177,8 @@ Information gain determines the reduction in uncertainty once the dataset has be
 [3] R. Saxena, "Dataaspirant," 23 12 2016. [Online]. Available: https://dataaspirant.com/k-nearest-neighbor-classifier-intro/. [Accessed 21 4 2023].    
 [4] N. S. Chauhan, "Decision Tree Algorithm, Explained," KD Nuggets, 9 2 2022. [Online]. Available: https://www.kdnuggets.com/2020/01/decision-tree-algorithm-explained.html. [Accessed 22 4 223].         
 [5] Scikit-Learn, "1.10 Decision Trees," [Online]. Available: https://scikit-learn.org/stable/modules/tree.html. [Accessed 22 4 2023].     
-[6] N. Tyagi, "What is Information Gain and Gini Index in Decision Trees?," Analytic Steps, 22 3 2021. [Online]. Available: https://www.analyticssteps.com/blogs/what-gini-index-and-information-gain-decision-trees. [Accessed 23 4 2023].     
- 
+[6] N. Tyagi, "What is Information Gain and Gini Index in Decision Trees?," Analytic Steps, 22 3 2021. [Online]. Available: https://www.analyticssteps.com/blogs/what-gini-index-and-information-gain-decision-trees. [Accessed 23 4 2023].         
+[7] V. Richer, "Understanding Decision Trees (once and for all!)," Towards Data Science, 2 3 2019. [Online]. Available: https://towardsdatascience.com/understanding-decision-trees-once-and-for-all-2d891b1be579. [Accessed 22 4 2023].      
 
 [x] https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf       
-[x] https://towardsdatascience.com/understanding-decision-trees-once-and-for-all-2d891b1be579   
 [x] https://www.kdnuggets.com/2020/01/decision-tree-algorithm-explained.html         
