@@ -2,7 +2,7 @@
 * [Introduction](#introduction)
 * [Data Collection](#data-collection)
 * [Grid Layout](#grid-layout)
-* [Ultrasonic Sensor](#ultrasonic-sensor)
+* [Sensor Selection](#sensor-selection)
     * [How Does the Ultrasonic Sensor Work](#how-it-works)
 * [Sources](#sources)
 
@@ -31,33 +31,56 @@ We can see from the figure above that the `System` section has a number of quest
 ### Microcontroller    
 As any electronics engineer or hobbyist will tell you, there is a wide range of microcontrollers on the market today, but when looking for a microcontroller to use in a TinyML application, we need to make sure that it is a 32-bit platform. TinyML applications are written in C++, and this has been very well tested on the Arm Cortex-M Series architecture and has been ported to other applications, such as the ESP32 [4].
 
-<a name="grid-layout"/>    
+A list of microcontrollers which can be used for a TinyML project are given below:
+- [Arduino Nano 33 BLE Sense](https://store-usa.arduino.cc/products/arduino-nano-33-ble-sense-with-headers)
+- [Adafruit TensorFlow Lite for Microcontrollers Kit](https://www.adafruit.com/product/4317)
+- [Adafruit EdgeBadge](https://www.adafruit.com/product/4400)
+- [SparkFun Edge](https://www.sparkfun.com/products/15170)
+- [Sony Spresense](https://developer.sony.com/develop/spresense/)
+- [Espressif ESP32-DevKitC](https://www.espressif.com/en/products/hardware/esp32-devkitc/overview)
+- [Espressif ESP-EYE](https://www.espressif.com/en/products/hardware/esp-eye/overview)       
+- [Synopsys DesignWare ARC EM Software Development Platform](https://www.synopsys.com/dw/ipdir.php?ds=arc-em-software-development-platform)      
+- [STM32F746 Discovery kit](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html)      
 
-# Grid Layout
-Below is the grid layout used for data capture:
+This is not an exhaustive list and also does not cover the potential applications which could be covered by FPGAs. 
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/11619696/218680821-7f5c8a0a-bb47-47bc-ae30-e29c09be653c.png">
-</p>
-
-This is a 3 ft by 3 ft grid, where each grid is 1 ft by 1 ft. 
-
-The data was collected using an Arduino Uno and two HC-SR04 ultrasonic sensors, pictures below:
-
-<p align="center">
-<img src = "https://user-images.githubusercontent.com/11619696/219598705-0c50ad55-56f3-4651-aa2e-22f323be8bb5.png" width="600" height="450">
-</p>
+We will not go into an extensive discussion here on microcontrollers, as this is covered [here](https://github.com/ofithcheallaigh/masters_project/wiki/Discussion-on-Hardware-and-Software#hardware)
 
 
-<a name="ultrasonic-sensor"/>
+<a name="sensor-selection"/>
+As the project got underway, a crucial point was reached when a decision had to be made on what sensor would be used for the data capture. An initial assessment was done on different sensors which could fit the scope of the project, keeping in mind considerations such as size, cost, accuracy sensor interface, range and voltage.
 
-# Ultrasonic Sensor
-This section of the wiki will go into the operation of the ultrasonic sensor, which was part of the kit used to gather the data for this project.
+With these things in mind, the following list of options was compiled:
+- Garmin LIDAR-Lite Optical Distance Sensor (V3)
+- Ultrasonic Distance Sensor
+- Garmin LIDAR-Lite Optical Distance Sensor (V4)
+- IR Distance Sensor
+- Large Ultrasonic (Sonar) with horn and UART Output
+- Adafruit MLX90640 IR Thermal Camera - 55 degree      
+
+The table below will detail some of the features of each:
+| Sensor Name | Measuring Distance | Height | Width | Depth | Accuracy | Voltage | Interface | cost |
+|-------------|--------------------|--------|-------|------ |----------|---------|-----------|------|
+| Garmin LIDAR-Lite Optical Distance Sensor - V3 | 40 m | 40 mm | 48 mm | 20 mm | ±2.5 cm at > 1m | - | I2C or PWN | $130 | 
+| Ultrasonic Distance Sensor | 2 cm to 450 cm | - | - | - | - | 3 - 5.5 V | - | $4 |
+| Garmin LIDAR-Lite Optical Distance Sensor (V4) | 5 cm - 10 m | 52.2 mm | 21.2 mm | 24.0 mm | ± 1 cm to 2 m <br> ± 2 cm to 4 m <br> ± 5 cm to 10 m | 4.75-5.25VDC | I2C or ANT | $60 |
+| IR Distance Sensor | 1 m | 18.6 mm | 44.3 mm | 13.5 mm | - | - | - | $15 |
+| Large Ultrasonic (Sonar) with horn and UART Output | 28 cm - 600 cm | - | - | - | 1 cm ± 0.5% | 3.3 - 5 V | UART | $29 |
+| Adafruit MLX90640 IR Thermal Camera - 55 degree | - | 25.7 mm | 17.7 mm | 16.0 mm | - 3.3 V | I2C | $75 |
+
+The main characteristics detailed above were scored in a weighted-scoring system, where the characteristics were weighted with numbers 1 to 7, where 1 was the least important characteristic, and 7 is the most important characteristic. After that, each characteristic was given a score of 1 if the characteristic for a particular feature was good, a score of 0 if it wasn't important, and -1 if it was bad. As an example, a score of -1 would be assigned to the cost of a very expensive sensor. 
+
+The full table can scores can be seen below:
+| | Weight | Garmin LIDAR - V3 | Total | Ultrasonic Sensor | Total | Garmin LIDAR V4 | Total | IR Sensor | Total | Large Ultrasonic Sensor | Total | Adafruit MLX90640 IR Thermal Camera - 55 degree | Total 
+|-----|-------|--------|---------|--------|--------|----------|----------|---------|---------|--------|--------|--------|--------|
+
+### Ultrasonic Sensor
+This section of the wiki will go into the operation of the ultrasonic sensor, which was 
 
 <a name="how-it-works"/>
 
-## How Does the Ultrasonic Sensor Work?
-The ultrasonic sensor's operating principle is quite simple. It works by emitting a sound wave (at 40 kHz) then waits for that wave to be reflected back, calculating the distance the wave travelled based on the time it took to receive that return signal `[1]`. The set up is shown in the diagram below:
+#### How Does the Ultrasonic Sensor Work?
+The ultrasonic sensor's operating principle is quite simple. It works by emitting a sound wave (at 40 kHz) and then waits for that wave to be reflected back, calculating the distance the wave travelled based on the time it took to receive that return signal `[1]`. The set-up is shown in the diagram below:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/11619696/221373557-c256b903-30b5-468c-b932-0637306434b3.png" />
@@ -79,7 +102,24 @@ The ultrasonic sensor used in this project was the HC-SR04 `[3]`. The main featu
 - Range of 2 cm to 400 cm 
 - Measuring angle of 15&deg;
 
-The sensor requires certain inputs which are provided by a microcontroller, which for this project, during the data collection phase is the Arduino Uno. 
+The sensor requires certain inputs which are provided by a microcontroller, which for this project, during the data collection phase is the Arduino Uno.   
+
+<a name="grid-layout"/>    
+
+# Grid Layout
+Below is the grid layout used for data capture:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/11619696/218680821-7f5c8a0a-bb47-47bc-ae30-e29c09be653c.png">
+</p>
+
+This is a 3 ft by 3 ft grid, where each grid is 1 ft by 1 ft. 
+
+The data was collected using an Arduino Uno and two HC-SR04 ultrasonic sensors, pictures below:
+
+<p align="center">
+<img src = "https://user-images.githubusercontent.com/11619696/219598705-0c50ad55-56f3-4651-aa2e-22f323be8bb5.png" width="600" height="450">
+</p>
 
 <a name="sources"/>
 
