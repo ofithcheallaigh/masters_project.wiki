@@ -9,7 +9,7 @@
     * [Machine Learning Algorithms][machlearnalgo]
     * [Neural Networks][nn]
 * [Data Collection][data_collection]
-    * [Ultrasonic Sensor][ultra]
+    <!--- * [Ultrasonic Sensor][ultra] --->
 * [Imbalanced Datasets][imbalance]
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
