@@ -4,6 +4,7 @@ This section of the document aims to provide a brief explanation of some of the 
 # Terms
 | Term      | Area used | Explanation |
 | ----------- |-----------| ----------- |
+| Backpropagation | Machine Learning | Algorithm designed to look for errors, working from output nodes back to input nodes |
 | Branch | Decision Tree | An entire tree's subsection |
 | Classification | Algorithms (All) | A supervised learning task where the aim is to predict a class label for a new data point |
 | Decision Node | Decision Trees | The place where a sub-node splits into another sub-node |
