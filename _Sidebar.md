@@ -4,8 +4,8 @@
 * [Explanation of Terms][expla]
 * [Literature Review][litrev]
 * [Background Information][background]
-    * [Discussion on Hardware and Software][hardware_software]
-    * [Machine Learning at the Edge][edgeml]
+    <!--- * [Discussion on Hardware and Software][hardware_software] --->
+    <!--- * [Machine Learning at the Edge][edgeml] --->
     * [Machine Learning Algorithms][machlearnalgo]
     * [Neural Networks][nn]
     * [TensorFlow][tf]
