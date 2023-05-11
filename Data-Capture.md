@@ -71,8 +71,13 @@ The table below will detail some of the features of each:
 The main characteristics detailed above were scored in a weighted-scoring system, where the characteristics were weighted with numbers 1 to 7, where 1 was the least important characteristic, and 7 is the most important characteristic. After that, each characteristic was given a score of 1 if the characteristic for a particular feature was good, a score of 0 if it wasn't important, and -1 if it was bad. As an example, a score of -1 would be assigned to the cost of a very expensive sensor. 
 
 The full table can scores can be seen below:
-| | Weight | Garmin LIDAR - V3 | Total | Ultrasonic Sensor | Total | Garmin LIDAR V4 | Total | IR Sensor | Total | Large Ultrasonic Sensor | Total | Adafruit MLX90640 IR Thermal Camera - 55 degree | Total 
-|-----|-------|--------|---------|--------|--------|----------|----------|---------|---------|--------|--------|--------|--------|
+
+<p align="center">
+<img src = "https://github.com/ofithcheallaigh/masters_project/assets/11619696/8d4b9ae2-c2ab-4995-b967-93fca00c4b7e" >
+</p>
+
+We can see from this table that the ultrasonic distance sensor and the large ultrasonic sensor both scored the same. The decision then came down to availability. Having a number of ultrasonic distance sensors available means that that sensor was picked. 
+
 
 ### Ultrasonic Sensor
 This section of the wiki will go into the operation of the ultrasonic sensor, which was 
