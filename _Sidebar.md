@@ -9,6 +9,7 @@
     * [Machine Learning Algorithms][machlearnalgo]
     * [Neural Networks][nn]
     * [TensorFlow][tf]
+    * [Hyperparameter Tuning][hype]
 * [Data Collection][data_collection]
     <!--- * [Ultrasonic Sensor][ultra] --->
 * [Imbalanced Datasets][imbalance]
@@ -32,4 +33,5 @@
 [hardware_software]:https://github.com/ofithcheallaigh/masters_project/wiki/Discussion-on-Hardware-and-Software
 [expla]:https://github.com/ofithcheallaigh/masters_project/wiki/Explanation-of-Terms
 [Machlearnalgo]:https://github.com/ofithcheallaigh/masters_project/wiki/Machine-Learning-Algorithms
-[tf]: https://github.com/ofithcheallaigh/masters_project/wiki/Tensorflow
+[tf]: https://github.com/ofithcheallaigh/masters_project/wiki/Tensorflow     
+[hype]: https://github.com/ofithcheallaigh/masters_project/wiki/Neural-Network-Hyperparameters
