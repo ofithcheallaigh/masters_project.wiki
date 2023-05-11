@@ -8,7 +8,7 @@
     * [Machine Learning at the Edge][edgeml]
     * [Machine Learning Algorithms][machlearnalgo]
     * [Neural Networks][nn]
-    * [Tensor Flow][tf]
+    * [TensorFlow][tf]
 * [Data Collection][data_collection]
     <!--- * [Ultrasonic Sensor][ultra] --->
 * [Imbalanced Datasets][imbalance]
