@@ -1,7 +1,9 @@
 # Introduction
-This section of the wiki will provide information on the various algorithms used while carrying out initial data analysis. Each algorithm will be described in its section.      
+This section of the wiki will provide information on some of the algorithms used while carrying out initial data analysis. The algorithms which produced the most promising results were the `k-nearest neighbour` algorithm, and the `Decision Tree` algorithm, and as such they will be covered here.
 
-# k-Nearest Neighbors     
+These are type of `classification` algorithms.
+
+## k-Nearest Neighbors     
 The k-nearest neighbours algorithm is also referred to as `K-NN` or `kNN`. 
 
 `KNN` is a non-parametric, supervised learning classifier, which uses proximity to make classifications or predictions around the grouping of an individual data point. The `KNN` algorithm can be used for regression tasks, it is prominently used for classification `[1]` (and this is the context in which we will examine it). The K-Nearest Neighbours algorithm is one of the simplest, but most commonly used classifiers used in supervised learning `[2]`.
@@ -10,7 +12,7 @@ The KNN algorithm does not technically train a model to make predictions, instea
 
 When looking at classification problems, each class is assigned a label, and the label is assigned based on the label most commonly appearing around a given data point. It is important to keep in mind that while this process is referred to as a majority vote, this is not technically true - a majority vote would suggest greater than 50% is required to assign a label, but, this is not the case. For example, if a grouping contained four labels: `label1`, `label2`, `label3` and `label41`, with each label having the following percentages: `label1`: 35%, `label2`: 15%, `label3`: 25%, `label4`: 25%, we can see that `label1` will be the label assigned to the group. 
 
-## Algorithm Steps
+### Algorithm Steps
 The high-level steps for the KNN algorithm can be described as:
 - Decide on the value of k: k is a hyperparameter. which is picked by the user. This will be discussed more below.
 - Calculate the distance between each training data point and the input data point
@@ -44,14 +46,14 @@ Other methods include Manhattan, Minkowski, and Hamming distances.
 
 When looking at the Euclidean distance method, the distance between the chosen query point and the surrounding data points is calculated, and it is these distances that are used to form what are called decision boundaries. The decision boundaries are what separate the data points into various regions. 
 
-## What is the k?
+### What is the k?
 In the most simple terms, the `k` value in KNN is the number of neighbours we are interested in finding, for a given data point. If we select `k=1`, all points in the dataset will be assigned to a single class. Selecting `k=2` will split the dataset into two groups, and so on.
 
 One must be careful when setting a value for `k`, as wrong values can lead to over-fitting or under-fitting. However, the figure picked for `k` will depend on the data, however, some suggest that odd numbers of `k` are recommended to avoid coupling within the data. 
 
 The KNN algorithm has several advantages. First, it is called a "lazy" learning algorithm, meaning it does not require any training data to build a model, instead, as discussed, it stores all that training data, and uses that to make predictions. This means that KNN can be useful for smaller datasets. 
 
-## Algorithm Pseudo-code
+### Algorithm Pseudo-code
 Below is the pseudo-code for the KNN algorithm [3]:
 1. Calculate $d(x,y)$ for `y=1,2,..., n`
 2. Arrange the calculated `n` distances in a non-decreasing order
@@ -60,7 +62,7 @@ Below is the pseudo-code for the KNN algorithm [3]:
 5. Let `k_y` denote the number of elements which are members of the `y^th` class
 6. If $k_y > k_j \forall k \neq j$
 
-# Decision Trees
+## Decision Trees
 Decision trees are a powerful machine learning algorithm which can perform both classification and regression tasks and can be capable of fitting large, complex datasets. 
 
 Classification tasks can be broken into two steps: learning and prediction. In the learning step, the model is developed based on a provided dataset. In the prediction step, the trained model is used to make predictions on new data. Decision trees work by learning **decision rules** from prior data. These rules are then used to predict the class or value of a new data point [4].
@@ -79,7 +81,7 @@ Decision trees themselves can be split into two groups:
 
 We can see that the type of decision tree needed for a task is based on the type of target variable. 
 
-## Advantages and Disadvantages
+### Advantages and Disadvantages
 Decision trees have several advantages, which include [5]:
 - Simple to understand and interpret
 - Can be visualised
@@ -94,7 +96,7 @@ Some disadvantages would include [5]:
 - Some problems are not suited to analysis by decision trees
 - Decision tree learners can create biased trees if some classes within the dataset are dominant. For this reason, it is important to balance the datasets.
 
-## Making predictions
+### Making predictions
 To try and understand how the decision tree algorithm makes predictions. We will use an example where we will use the weather conditions to decide if kids should go out and play. To do this, we will use weather data gathered from the previous ten days, which contains information on the weather type (sunny, raining etc,), the temperature, the humidity, and the wind conditions. Finally, information was gathered on whether the kids went out to play. The decision tree for this could look something like this:
 
 <p align="center">
