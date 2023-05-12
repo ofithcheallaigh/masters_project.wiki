@@ -87,6 +87,11 @@ These results indicate that using the available datasets, classification models 
 
 The same process as detailed for the binary search is followed for the grid search, with one slight change in the code to use the grid number instead of the object label: `y = data['Grid']`. This `y` is then fed into the `train_test_split` function to create the datasets. 
 
+Running the models produces the following results:
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/da05821b-b4b6-407f-a365-dd56baffff05">
+</p>
+
 
 
 
