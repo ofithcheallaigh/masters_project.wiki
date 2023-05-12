@@ -6,6 +6,8 @@ I recommend starting with the [Introduction](https://github.com/ofithcheallaigh/
 
 ![image](https://user-images.githubusercontent.com/11619696/227741471-b0d5b19f-b4b2-4d1d-99fb-ee39755f97b9.png)
 
+<!---
 This will be my footnote<sup>[1](#myfootnote1)</sup>.     
 <a name="myfootnote1">1</a>: Footnote content goes here
+--->
 
