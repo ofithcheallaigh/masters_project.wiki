@@ -34,7 +34,6 @@ The next step is to pick out the data we want for processing, and then split the
 # X and y are what will be passed through the algorithms to train the model
 X = data[feature_names]
 y = data['LabelObject'] # Use if carrying out a binary search
-# y = data['Grid'] # Use if carrying out a grid search
 
 # Creating Training and Test sets
 X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0) # train_test_split is the best way to spilt up the data
@@ -85,5 +84,9 @@ We can see from this that the `Decision Tree Classifier` and the `K-Nearest Neig
 
 ## Grid Search
 These results indicate that using the available datasets, classification models are able to detect if an object is there or not. The next step now is to understand if these models can detect an object based on the grid location from which the data was collected. To do this, the datasets required a modification to ensure they were balanced (a discussion on this can be found [here](https://github.com/ofithcheallaigh/masters_project/wiki/Imbalanced-Datasets).
+
+The same process as detailed for the binary search is followed for the grid search, with one slight change in the code to use the grid number instead of the object label: `y = data['Grid']`. This `y` is then fed into the `train_test_split` function to create the datasets. 
+
+
 
 
