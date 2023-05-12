@@ -76,7 +76,15 @@ gnb.fit(X_train, y_train)
 print('Accuracy of GNB classifier on training set: {:.2f}'.format(gnb.score(X_train, y_train)))
 # print('Accuracy of GNB classifier on test set: {:.2f}'.format(gnb.score(X_test, y_test))) 
 ```
-Please note the accuracy results are presented to two significant figures, and converted to a percentage value.      
+Please note the accuracy results are presented to two significant figures, and converted to a percentage value. A screenshot of how the printout is generated in the IDE is shown below:
+
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/067054ba-766e-4ef7-a6f3-3d38b2c5e2c2" width=35% height=35% >
+</p>
+
+
+
+   
 The results of this analysis can be seen below:
 <p align="center">
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/622d74a4-96f0-45ff-9fb9-39d9dab62ada">
