@@ -111,7 +111,7 @@ The sensor requires certain inputs which are provided by a microcontroller, whic
 
 <a name="grid-layout"/>    
 
-# Grid Layout
+### Grid Layout
 Below is the grid layout used for data capture:
 
 <p align="center">
@@ -125,6 +125,25 @@ The data was collected using an Arduino Uno and two HC-SR04 ultrasonic sensors, 
 <p align="center">
 <img src = "https://user-images.githubusercontent.com/11619696/219598705-0c50ad55-56f3-4651-aa2e-22f323be8bb5.png" width="600" height="450">
 </p>
+
+## Objects and location
+As has been stated, the data will be collected from a hallway, which can be seen below:
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/fd2c6dc6-96b4-4435-943f-a30dff6075f5" width="50%" height="50%">
+</p>
+
+This hallway has a door which can be closed for data collection. The image below shows the large bin, which was used for data collection, in the hallway:
+
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/b36a1cb5-9df7-46dd-8250-07001adfbce5" width="50%" height="50%">
+</p>
+
+## Format
+The data collection system outputs the data to a serial port. This can be monitored using an application called Tera Term, shown below:
+<p align="center">
+<img src = "https://github.com/ofithcheallaigh/masters_project/assets/11619696/a7eccf0f-31f3-4158-a0e6-a8b982242fab">
+</p>
+
 
 <a name="sources"/>
 
