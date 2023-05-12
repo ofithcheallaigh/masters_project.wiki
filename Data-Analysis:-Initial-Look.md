@@ -102,6 +102,13 @@ Running the models produces the following results:
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/da05821b-b4b6-407f-a365-dd56baffff05">
 </p>
 
+This analysis shows that, like the binary search, the models are able to detect with high accuracy, the presence of an object. And like the grid analysis, it can be seen that the `Decision Tree Classifier` and the `K-Nearest Neighbours` classifier produce an accuracy of 100% for both the training and testing datasets. 
+
+The fact that most of the results for the binary analysis and the grid analysis and the same for the training and test datasets could be due to the fact that there is not a lot of variation in the data, due to the fact that the measurement set up and the object, do not move throughout the data collection process (do not move when placed in a grid, that is). This will likely mean that there is not a lot of variation in the data, so the split generated for training "looks" a lot like that data split for testing. One way to investigate this is to pass data to the algorithms that they have not seen previously. The outcome of this analysis will guide the future of the research because based on what this analysis indicates, there may be no need to implement a navigation system using machine learning techniques when potentially a threshold value enclosed in some `if` statement could suffice, i.e. if less than the threshold, there is an object. And while this may be enough to detect an abject, it does not help a person navigate a hallway. 
+
+## Unseen data investigation
+
+
 
 
 
