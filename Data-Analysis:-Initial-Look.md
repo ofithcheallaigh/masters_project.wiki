@@ -75,12 +75,15 @@ gnb.fit(X_train, y_train)
 print('Accuracy of GNB classifier on training set: {:.2f}'.format(gnb.score(X_train, y_train)))
 # print('Accuracy of GNB classifier on test set: {:.2f}'.format(gnb.score(X_test, y_test))) 
 ```
+Please note the accuracy results are presented to two significant figures, and converted to a percentage value.      
 The results of this analysis can be seen below:
 <p align="center">
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/622d74a4-96f0-45ff-9fb9-39d9dab62ada">
 </p>
 
-We can see from this that the `Decision Tree Classifier` and the `K-Nearest Neighbours algorithms score 100% accuracy. We can also see that they get 100% for both the training and the test dataset.
+We can see from this that the `Decision Tree Classifier` and the `K-Nearest Neighbours` algorithms score 100% accuracy. We can also see that they get 100% for both the training and the test dataset.
+
+These results indicate that using the available datasets, classification models are able to detect 
 
 
 
