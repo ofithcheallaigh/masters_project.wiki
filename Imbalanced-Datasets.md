@@ -10,7 +10,7 @@ In the initial "is there an object there" analysis, I applied the whole of the t
 Now, if we feed both dataset into the algorithm, and if we take Grid 1 as an example, we not have 1000 samples from Grid 1 being modelled against 9000 samples for Grid 0. This means that the Grid 0 data becomes the majority, or dominant dataset, and therefore creates an imbalance. 
 
 
-# Whys is this a problem?
+## Whys is this a problem?
 According to the Google Developers Foundational Course on Machine learning [1], there are three degrees of imbalance: mild, moderate and extreme. They break the degree of imbalance down as follows:
 
 | Degree of Imbalance | Size of Minority Class |
@@ -21,6 +21,7 @@ According to the Google Developers Foundational Course on Machine learning [1], 
 
 The above table tells us that working with any imbalanced dataset is an issue, but the impact that issue could have varies depending on amount of imbalance. This is because classification models in ML are generally built on the assumption that there will be an equal number of data points for each class [2]. If a dataset is imbalanced, the model will spend most of the time being trained on the majority data. 
 
+## Balancing the datasets
 To balance the datasets for this research, the data gathered for `no object` will be added to the data object datasets, with the data for no object being assigned the grid position of 0. This was achieved with the following bit of code, where `dataset1` and `dataset2` will be the datasets for an object and no object. Also, please note the code snippet does not include any required imports:
 
 ```
@@ -76,6 +77,7 @@ The `grid0` in the name indicates that the no-object data has been added. The sc
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/f5ea2277-335d-4d02-9944-fc9922f03514" width="50%" height="50%">
 </p>
 
+This screenshot is from `grid0_closeddoor_clearhallway.csv`.
 
 # Sources
 [1] “Imbalanced Data.” Machine Learning . Jul. 18, 2022. https://developers.google.com/machine-learning/data-prep/construct/sampling-splitting/imbalanced-data (accessed: Feb. 08, 2022).
