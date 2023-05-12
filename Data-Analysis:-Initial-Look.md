@@ -228,5 +228,7 @@ This analysis produces a number of outcomes. First, having a threshold value alo
 1. Train the machine learning algorithms on data from as many objects as possible
 2. Use deep learning techniques to detect objects.
 
+Obviously, training the algorithms on a massive amount of data is not practicable, so training neural networks is the next step to investigate.
+
 
 
