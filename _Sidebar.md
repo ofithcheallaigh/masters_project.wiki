@@ -15,7 +15,7 @@
 * [Imbalanced Datasets][imbalance]
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
-    * [Data Analysis: Initial Look][data_initial]
+    * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
 
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
@@ -24,7 +24,7 @@
 [imbalance]: https://github.com/ofithcheallaigh/masters_project/wiki/Imbalanced-Datasets
 [dtcv]: https://github.com/ofithcheallaigh/masters_project/wiki/Decision-Trees
 [data_intro]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis
-[data_initial]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Initial-Look
+[data_initial_ml]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Machine-Learning-Algorithms
 [data_collection]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Capture
 [nn]: https://github.com/ofithcheallaigh/masters_project/wiki/Neural-Networks
 [background]: https://github.com/ofithcheallaigh/masters_project/wiki/Background-Information
