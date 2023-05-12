@@ -3,6 +3,8 @@ This section will contain the results of work carried out to obtain the initial 
 
 The data was processed first to understand how well various models could be trained to detect if there was an object in place. After that, the data was trained to determine how well a model could be trained to detect if there was an object when looking at the grids. 
 
+Please note, both my MSc Machine Learning module and Deep Learning module were used as sources for this analysis.
+
 # Classification Analysis
 ## Binary Search
 The datasets were first processed through a number of ML classification algorithms to understand how well the ML techniques were at detecting the presence of an object. In this analysis, each dataset for an object is processed alongside the dataset for no object.
