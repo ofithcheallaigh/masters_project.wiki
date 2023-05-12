@@ -19,12 +19,62 @@ According to the Google Developers Foundational Course on Machine learning [1], 
 | Moderate | 1% to 2% of the dataset |
 | Extreme | <1% of the dataset | 
 
-The above table tells us that working with any imbalanced dataset is an issue, but the impact that issue could have varies depending on amount of imbalance. This is because classification models in ML are generally built on the assumption that there will be an an equal number of data points for each class [2]. If a dataset is imbalanced, the model will spend most of the time being trained on the majority data. 
+The above table tells us that working with any imbalanced dataset is an issue, but the impact that issue could have varies depending on amount of imbalance. This is because classification models in ML are generally built on the assumption that there will be an equal number of data points for each class [2]. If a dataset is imbalanced, the model will spend most of the time being trained on the majority data. 
 
-There are a number of things that can be done when dealing with imbalanced datasets, such as:
-1. Try to train in the true distribution of the dataset
-2. The majority dataset can be down-sampled
+To balance the datasets for this research, the data gathered for `no object` will be added to the data object datasets, with the data for no object being assigned the grid position of 0. This was achieved with the following bit of code, where `dataset1` and `dataset2` will be the datasets for an object and no object. Also, please note the code snippet does not include any required imports:
 
+```
+def modify_to_grid_zero_fn(data):
+    # mod_dataset2 = dataset2
+    data.drop(['Grid'],axis=1) # Dropping the original grid with various grid numbers
+    data['Grid'] = 0 # Replacing with new grid with 0
+    return data
+
+
+len_dataset1 = len(dataset1) 
+len_dataset2 = len(dataset2) 
+
+grid_dataset1_lengths = []
+grid_dataset2_lengths = []
+# for y in range(len_dataset1):
+for x in range(1,10):
+    grid_length1 = len(dataset1[dataset1['Grid']==x])
+    grid_dataset1_lengths.append(grid_length1)
+    grid_length2 = len(dataset2[dataset2['Grid']==x])
+    grid_dataset2_lengths.append(grid_length2)
+
+## Balancing dataset
+# Now I have the lengths for the data in each grid, I need to start building a new dataset for the grid 0 data
+data_points = sum(grid_dataset2_lengths) / len(grid_dataset2_lengths)
+data_points = data_points / len(grid_dataset2_lengths) # I will need to take this value from each grid data
+data_points = int(data_points)
+
+# Now to try and build the dataset
+# new_dataset = pd.DataFrame(columns=["Channel1", "Channel2", "LabelObject", "Grid"])
+new_dataset = pd.DataFrame()
+for x in range(1,10):
+    temp_data = dataset2[dataset2['Grid']==x]
+    temp_data = temp_data.iloc[:data_points,:]
+    new_dataset = new_dataset.append(temp_data)
+
+dataset2 = modify_to_grid_zero_fn(new_dataset) 
+
+data = np.vstack((dataset1,dataset2)) # Create a variable with one dataset stacked on the other 
+```
+
+With the `data` now in place, this can be saved to a .csv file using `data.to_csv` function.
+
+When created, these datasets were given the following names:
+- `grid0_closeddoor_clearhallway.csv`: The object data is the closed door, and the no-object data is from a clear hallway
+- `grid0_displaystand_clearhallway.csv`: The object data is the display stand, and no-object data is from a clear hallway
+- `grid0_largebin_clearhallway.csv`: The object data is the large bin, and no-object data is from a clear hallway
+- `grid0_storagebox_clearhallway.csv`: The object data is the storage box, and no-object data is from a clear hallway
+
+The `grid0` in the name indicates that the no-object data has been added. The screenshot below shows an example of this dataset, where the transition happens from grid 9 to grid 0:
+
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/f5ea2277-335d-4d02-9944-fc9922f03514" width="50%" height="50%">
+</p>
 
 
 # Sources
