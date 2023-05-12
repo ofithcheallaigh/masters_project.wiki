@@ -12,6 +12,7 @@ This page aims to provide comprehensive a list of terms and abbreviations used t
 | TFL | TensorFlow Lite |
 | GPIO | General Purpose Input/Output |
 | IC | Integrated Circuit |
+| IDE | Integrated Development Environment |
 | IG | Information Gain |
 | IMU | Inertial Measurement Unit | 
 | IoT | Internet of Things |
