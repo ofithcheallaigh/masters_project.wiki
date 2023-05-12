@@ -81,11 +81,9 @@ The results of this analysis can be seen below:
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/622d74a4-96f0-45ff-9fb9-39d9dab62ada">
 </p>
 
-We can see from this that the `Decision Tree Classifier` and the `K-Nearest Neighbours` algorithms score 100% accuracy. We can also see that they get 100% for both the training and the test dataset.
+We can see from this that the `Decision Tree Classifier` and the `K-Nearest Neighbours` algorithms score 100% accuracy for both the training and the test dataset, with Gaussian Naïve Bayes producing the lowest accuracy value when trying to detect the display stand, with an accuracy of 69%.
 
-These results indicate that using the available datasets, classification models are able to detect 
-
-
-
+## Grid Search
+These results indicate that using the available datasets, classification models are able to detect if an object is there or not. The next step now is to understand if these models can detect an object based on the grid location from which the data was collected. To do this, the datasets required a modification to ensure they were balanced (a discussion on this can be found [here](https://github.com/ofithcheallaigh/masters_project/wiki/Imbalanced-Datasets).
 
 
