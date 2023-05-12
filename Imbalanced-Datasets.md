@@ -21,7 +21,7 @@ According to the Google Developers Foundational Course on Machine learning [1], 
 
 The above table tells us that working with any imbalanced dataset is an issue, but the impact that issue could have varies depending on amount of imbalance. This is because classification models in ML are generally built on the assumption that there will be an equal number of data points for each class [2]. If a dataset is imbalanced, the model will spend most of the time being trained on the majority data. 
 
-## Balancing the datasets
+# Balancing the datasets
 To balance the datasets for this research, the data gathered for `no object` will be added to the data object datasets, with the data for no object being assigned the grid position of 0. This was achieved with the following bit of code, where `dataset1` and `dataset2` will be the datasets for an object and no object. Also, please note the code snippet does not include any required imports:
 
 ```
