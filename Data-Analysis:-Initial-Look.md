@@ -1,8 +1,88 @@
 # Introduction
 This section will contain the results of work carried out to obtain the initial analysis when the data sets were processed to train models. 
 
-The data was processed first to understand how well various models could be trained to detect if there was an object in place. After that, the the data was trained to determine how well a model could be trained to detect if there was an object when looking from the grids. 
+The data was processed first to understand how well various models could be trained to detect if there was an object in place. After that, the data was trained to determine how well a model could be trained to detect if there was an object when looking at the grids. 
 
-Information on how the data was collected can be found [here](https://github.com/ofithcheallaigh/masters_project/wiki/Data-Capture).
+# Classification Analysis
+## Binary Search
+The datasets were first processed through a number of ML classification algorithms to understand how well the ML techniques were at detecting the presence of an object. In this analysis, each dataset for an object is processed alongside the dataset for no object.
+
+The models selected for the task were:
+- Logistic Regression
+- Decision Tree Classifier
+- K-Nearest Neighbours
+- Linear Discriminant Analysis 
+- Gaussian Naive Bayes
+
+With the datasets ready and taken into the Python program, they were brought together into one `DataFrame`, and the `DataFrame` was assigned column names:
+
+```
+data = np.vstack((dataset2,dataset3,dataset4,dataset4)) # 4 individual datasets
+data = pd.DataFrame(data) # Convert to DataFrame
+data.columns=["Channel1","Channel2","LabelObject","Grid"] # Assign column names
+```
+The features were assigned to a variable name `feature_names = ['Channel1','Channel2'] # Features we are interested in`, to allow for ease of selection.
+
+Next, the `LabelObject`, which in the original dataset were a `Yes`, for an object being present, and a `No`, for no object is present, were replaced with a 1 and a 0:
+```
+# Replaces Yes/No with 1/0. Required because some algorithms will not accept categorical data
+data.LabelObject.replace(('Yes', 'No'), (1, 0), inplace=True) 
+```
+
+The next step is to pick out the data we want for processing, and then split the data into training and testing datasets:
+```
+# X and y are what will be passed through the algorithms to train the model
+X = data[feature_names]
+y = data['LabelObject'] # Use if carrying out a binary search
+# y = data['Grid'] # Use if carrying out a grid search
+
+# Creating Training and Test sets
+X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0) # train_test_split is the best way to spilt up the data
+scaler=MinMaxScaler() # Using a scaler because there can be a lot of variability in the data values
+X_train = scaler.fit_transform(X_train)
+X_test = scaler.transform(X_test)
+```
+
+Then we process the data through the models to determine how well they preform:
+```
+# The sections below generate the model accuracy scores
+# Model: Logistic regression
+logReg = LogisticRegression()
+logReg.fit(X_train, y_train)
+print('Accuracy of Logistic regression classifier on training set: {:.2f}'.format(logReg.score(X_train, y_train))) 
+print('Accuracy of Logistic regression classifier on test set: {:.2f}'.format(logReg.score(X_test, y_test)))   
+
+# Model: Decision tree
+clf = DecisionTreeClassifier().fit(X_train, y_train)
+print('Accuracy of Decision Tree classifier on training set: {:.2f}'.format(clf.score(X_train, y_train))) 
+print('Accuracy of Decision Tree classifier on test set: {:.2f}'.format(clf.score(X_test, y_test))) 
+
+# Model: KNN
+knn = KNeighborsClassifier()
+knn.fit(X_train,y_train)
+print('Accuracy of K-NN classifier on training set: {:.2f}'.format(knn.score(X_train, y_train))) 
+print('Accuracy of K-NN classifier on test set: {:.2f}'.format(knn.score(X_test, y_test))) 
+
+# Model: Linear Discriminant Analysis
+lda = LinearDiscriminantAnalysis()
+lda.fit(X_train, y_train)
+print('Accuracy of LDA classifier on training set: {:.2f}'.format(lda.score(X_train, y_train))) 
+print('Accuracy of LDA classifier on test set: {:.2f}'.format(lda.score(X_test, y_test))) 
+
+# Model: Gaussian Naive Bayes
+gnb = GaussianNB()
+gnb.fit(X_train, y_train)
+print('Accuracy of GNB classifier on training set: {:.2f}'.format(gnb.score(X_train, y_train)))
+# print('Accuracy of GNB classifier on test set: {:.2f}'.format(gnb.score(X_test, y_test))) 
+```
+The results of this analysis can be seen below:
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/622d74a4-96f0-45ff-9fb9-39d9dab62ada">
+</p>
+
+We can see from this that the `Decision Tree Classifier` and the `K-Nearest Neighbours algorithms score 100% accuracy. We can also see that they get 100% for both the training and the test dataset.
+
+
+
 
 
