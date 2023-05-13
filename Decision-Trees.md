@@ -24,12 +24,6 @@ The algorithm used for k-fold cross validation is:
 
 An important thing to note is that for k-folds, each group will be used at least once for the hold-out or test data set.
 
-## Analysis
-When looking at the data set used to determine grid performance, 
-
-![grid_analysis_decision_tree_image_matlab](https://user-images.githubusercontent.com/11619696/218324408-69699c9c-37ff-43e8-95fb-7c3726b23de0.png)
-
-
 # Sources
-[1] https://scikit-learn.org/stable/modules/tree.html
+[1] Scikit Learn, "1.10. Decision Trees," [Online]. Available: https://scikit-learn.org/stable/modules/tree.html. [Accessed 13 5 2023].
 
