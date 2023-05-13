@@ -122,64 +122,49 @@ This analysis shows that the accuracy is not as good with 2 neurons at the input
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/e66e1edb-cb88-423b-ab2b-d87d5ec01262">
 </p>
 
-# Selecting Parameters
-With the analysis complete it is time to pick the model parameters which will be used to deploy on the constrained device.
+To complete this full analysis, adding in an extra mid-layer was investigated. The code for this is shown below:
 
-Given what has been learned about the accuracy which can be achieved using either 2 or 10 neurons on the input, two models will be generated, which can be evaluated on the constrained device for performance. 
-
-## Generating the Model Output
-The code to train the model for the 10-neuron input layer will be as follows:
 ```
-# n is selected as needed
-# n = 2
-# n = 10
 opt_sgd_2 = SGD(learning_rate=0.01) # Changed from 0.01
+
 model_sgd_2 = Sequential()
-model_sgd_2.add(Dense(n, activation='relu', kernel_initializer='he_normal', input_shape=(n_features,)))
+model_sgd_2.add(Dense(2, activation='relu', kernel_initializer='he_normal', input_shape=(n_features,)))
+model_sgd_2.add(Dense(20, activation='relu', kernel_initializer='he_normal'))
 model_sgd_2.add(Dense(20, activation='relu', kernel_initializer='he_normal'))
 model_sgd_2.add(Dense(10, activation='softmax'))
 # compile the model
 model_sgd_2.compile(optimizer=opt_sgd_2, loss='sparse_categorical_crossentropy', metrics=['accuracy'])
 
-history_sgd_2 = model_sgd_2.fit(X_train, y_train, epochs=300, batch_size=128, validation_data=(X_test, y_test))
+history_sgd_2 = model_sgd_2.fit(X_train, y_train, epochs=epoch_num, batch_size=batch_num, validation_data=(X_test, y_test))
 ```
-When looking at the 2-layer input, the following performance can be expected for accuracy and loss. The precision, recall and f1-scores are also presented.
+
+Where `epoch_num` and `batch_num` are the additional parameters which produced the best results. 
+
+Using the knowledge gained from the steps detailed above a few parameters were processed, and the following were identified. These parameters are shown below:
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/f67fbca3-ed1b-4495-bd6c-bf67040c00ea">
+</P
+
+These are the parameters which will go forward to generate the model for deployment. This model produces the following results:
+
+![image](https://github.com/ofithcheallaigh/masters_project/assets/11619696/6166d1b0-d5a1-4fb2-a60b-387c68d3f954)
+
+
 
 Accuracy:
 <p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/a7310319-b84b-40b6-8250-ec00de181656" width="50%" height="50%">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/3716b77f-e572-452b-b662-88d278d07611" width="50%" height="50%">
 </p>
 
 Loss:
 <p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/5e59fdd6-62dc-4f5e-9337-d4f176e4dd4a" width="50%" height="50%">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/f3ceac2d-0809-492d-accb-d2e6a3e3ba6d" width="50%" height="50%">
 </p>
 
 Metrics:
 <p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/283b1f0a-a95b-47a9-a8c7-e29b1f23bf5a" width="30%" height="30%">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/6166d1b0-d5a1-4fb2-a60b-387c68d3f954" width="30%" height="30%">
 </p>
-
-
-When looking at the 10-layer input, the following performance can be expected for accuracy and loss. The precision, recall and f1-scores are also presented.
-
-Accuracy:
-<p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/0e2cbc08-b241-4a80-ba57-e3a1c5fe000d">
-</p>
-
-Loss:
-<p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/8ffbe0a2-deeb-45b2-82ec-57ad94ad1bc8">
-</p>
-
-
-Metrics:
-<p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/1e61fbed-5ea0-4981-afab-b52598037f7d">
-</p>
-
-
 
 
 
