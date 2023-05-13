@@ -16,6 +16,7 @@
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
     * [Data Analysis: EDA][eda]
+    * [Data Analysis: Extra Analysis][extra_analysis]
     * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
 
 
@@ -37,3 +38,4 @@
 [tf]: https://github.com/ofithcheallaigh/masters_project/wiki/Tensorflow     
 [hype]: https://github.com/ofithcheallaigh/masters_project/wiki/Neural-Network-Hyperparameters
 [eda]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-EDA
+[extra_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Extra-Analysis
