@@ -140,7 +140,7 @@ void loop()
     }
   }
 
-  Serial.println("Blah");
+  Serial.println("Blah"); // Put here to see where I am in the code
   
   delay(5000);
 
@@ -339,3 +339,10 @@ for (int i = 0; i < NUM_GRIDS; i++)
   Serial.println(tflOutputTensor->data.f[i],2); // The int here gives the decimal places
 }
 ```
+
+When this code is run, the following is obtained:
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/c0222dab-7b76-456e-aa0a-777dbf9bdbf5">
+</p>
+
+This same output is obtained no matter what grid the input data was gathered from.
