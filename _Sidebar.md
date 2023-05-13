@@ -19,7 +19,7 @@
     * [Data Analysis: Extra Analysis][extra_analysis]
     * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
     * [Data Analysis: Neural Networks][nn_analysis]
-
+* [Arduino Deployment][arduino]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
@@ -41,3 +41,4 @@
 [eda]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-EDA
 [extra_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Extra-Analysis
 [nn_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Neural-Networks
+[arduino]: https://github.com/ofithcheallaigh/masters_project/wiki/Arduino-Implementation
