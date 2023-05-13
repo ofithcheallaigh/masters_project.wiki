@@ -15,8 +15,8 @@
 * [Imbalanced Datasets][imbalance]
 * [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
-    * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
     * [Data Analysis: EDA][eda]
+    * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
 
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
