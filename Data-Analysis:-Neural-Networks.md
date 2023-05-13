@@ -147,10 +147,6 @@ Using the knowledge gained from the steps detailed above a few parameters were p
 
 These are the parameters which will go forward to generate the model for deployment. This model produces the following results:
 
-![image](https://github.com/ofithcheallaigh/masters_project/assets/11619696/6166d1b0-d5a1-4fb2-a60b-387c68d3f954)
-
-
-
 Accuracy:
 <p align="center">
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/3716b77f-e572-452b-b662-88d278d07611" width="50%" height="50%">
@@ -163,7 +159,7 @@ Loss:
 
 Metrics:
 <p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/6166d1b0-d5a1-4fb2-a60b-387c68d3f954" width="30%" height="30%">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/6166d1b0-d5a1-4fb2-a60b-387c68d3f954" width="50%" height="50%">
 </p>
 
 
