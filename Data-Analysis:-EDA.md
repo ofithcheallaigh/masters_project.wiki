@@ -41,9 +41,10 @@ legend({'Grid 1';'Grid 2';'Grid 3';'Grid 4';'Grid 5';'Grid 6';'Grid 7'; 'Grid 8'
 
 The scatter plot for all the datasets is shown below:
 <p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/b53a1c2d-b42e-4d1d-9e35-922c01f36fac">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/b53a1c2d-b42e-4d1d-9e35-922c01f36fac" width="150%" height="150%">
 </p>
 
+This data shows that there is a good separation between the data, which will be helpful in this research.
 
 
 
