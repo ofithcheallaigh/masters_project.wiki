@@ -159,12 +159,8 @@ Loss:
 
 Metrics:
 <p align="center">
-<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/6166d1b0-d5a1-4fb2-a60b-387c68d3f954" width="50%" height="50%">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/6166d1b0-d5a1-4fb2-a60b-387c68d3f954" width="70%" height="70%">
 </p>
-
-
-
-The same epoch and batch size will be used for both, but the `n` value will ultimately generate different accuracy figures. 
 
 With the models trained, the following code will produce the `.h` file which will be used on the constrained device:
 
