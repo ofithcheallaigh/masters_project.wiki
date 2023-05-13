@@ -3,13 +3,6 @@ This section of the wiki will provide information on some of the algorithms used
 
 These are type of `classification` algorithms.
 
-## Decision Trees
-Decision trees (DT) are a supervised learning technique used for classification and regression. The goal of a DT is to generate a model that can predict the outcome by generating decision rules based on training data [0].
-
-DTs are quite popular because they are relatively easy to understand, and the tree can be visualised - however, the tree is not always simple. However, it is important to note that DTs rules can become complex, which means the rules do not generalise well which can lead to over-fitting. There are methods, such as pruning, which can combat this problem.
-
-
-
 
 ## k-Nearest Neighbors     
 The k-nearest neighbours algorithm is also referred to as `K-NN` or `kNN`. 
