@@ -128,6 +128,6 @@ It appears that this tree has more decisions being made, which makes sense given
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/c123dea0-b6aa-4817-87c0-c759cf527c83">
 </p>
 
-
+Now a deeper analysis will be done to understand how well the data is classified using a number of machine learning algorithms.
 
 
