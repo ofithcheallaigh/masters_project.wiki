@@ -128,6 +128,62 @@ It appears that this tree has more decisions being made, which makes sense given
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/c123dea0-b6aa-4817-87c0-c759cf527c83">
 </p>
 
+# Cross Fold Analysis and Hold Outs
+A `cross-fold analysis` and `hold out` can also be carried out. To understand the impact of `cross fold`, we can vary the number of folds, and measure the accuracy
+
+The code to achieve this is shown below:
+```
+data_folder = "D:\Courses\UUJ\Research Project\masters_project\MATLAB\Data";
+run_folder = pwd;
+
+cd(data_folder);
+% [file,path] = uigetfile('*.csv','Select One or More Files','MultiSelect','on');
+% input_table = readtable(strcat(path,file));
+
+closedDoor = readtable("grid0_closeddoor_clearhallway.csv");
+displayStand = readtable("grid0_displaystand_clearhallway.csv");
+largeBin = readtable("grid0_largebin_clearhallway.csv");
+storageBox = readtable("grid0_storagebox_clearhallway.csv");
+
+% distrinution
+
+
+inputTable = vertcat(closedDoor,displayStand,largeBin,storageBox);
+
+predictorNames = {'Channel1','Channel2'};
+% toNormalise = inputTable(:,predictorNames);
+% N = normalize(toNormalise,'range');
+predictors = N;
+
+% response = inputTable.Grid;
+response = inputTable.LabelObject;
+
+mdl = fitcknn(predictors,response,'NumNeighbors',2); % Will be 2 or 10, depending on binary or grid
+
+% Now we will carry out cross validation of the model using crossval, 
+% using 5-fold cross validation
+cvmdl1= crossval(mdl,'KFold',10);
+
+% We can use Holdout to keep 30% of the data for evaluation
+cvmdl2 = crossval(mdl,'Holdout',0.3);
+
+% Output the loss and accuracy of the classifier for both the 5-fold 
+% cross validation and Handout validation
+cvm1loss = kfoldLoss(cvmdl1, 'LossFun', 'ClassifError');
+Accuracy1 = 1 - kfoldLoss(cvmdl1, 'LossFun', 'ClassifError');
+
+cvm2loss=kfoldLoss(cvmdl2, 'LossFun', 'ClassifError');
+Accuracy2 = 1 - kfoldLoss(cvmdl2, 'LossFun', 'ClassifError');
+```
+
+The accuracy results can be seen below:
+<p align="center">
+<img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/05a2ec1f-1d04-4931-95ee-668c8bed14d1">
+</p>
+
+
+
+
 Now a deeper analysis will be done to understand how well the data is classified using a number of machine learning algorithms.
 
 
