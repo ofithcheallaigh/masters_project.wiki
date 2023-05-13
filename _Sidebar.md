@@ -18,6 +18,7 @@
     * [Data Analysis: EDA][eda]
     * [Data Analysis: Extra Analysis][extra_analysis]
     * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
+    * [Data Analysis: Neural Networks][nn_analysis]
 
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
@@ -39,3 +40,4 @@
 [hype]: https://github.com/ofithcheallaigh/masters_project/wiki/Neural-Network-Hyperparameters
 [eda]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-EDA
 [extra_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Extra-Analysis
+[nn_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Neural-Networks
