@@ -4,7 +4,7 @@
 * [Explanation of Terms][expla]
 * [Literature Review][litrev]
 * [Background Information][background]
-    * [Decision Trees and Cross Validation][dtcv]
+    <!---* [Decision Trees and Cross Validation][dtcv] --->
     <!--- * [Discussion on Hardware and Software][hardware_software] --->
     <!--- * [Machine Learning at the Edge][edgeml] --->
     * [Machine Learning Algorithms][machlearnalgo]
