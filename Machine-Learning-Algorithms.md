@@ -8,10 +8,10 @@ Decision trees (DT) are a supervised learning technique used for classification 
 
 DTs are quite popular because they are relatively easy to understand, and the tree can be visualised - however, the tree is not always simple. However, it is important to note that DTs rules can become complex, which means the rules do not generalise well which can lead to over-fitting. There are methods, such as pruning, which can combat this problem.
 
-## Cross Validation
+### Cross Validation
 Cross-validation is a statistical method used to estimate how well  ML models perform. 
 
-### k-Fold Cross Validation
+#### k-Fold Cross Validation
 Cross-validation is a resampling procedure used to evaluate an ML model on a limited data set. The `k` parameter refers to the number of groups that a given data sample is split into. Cross-validation uses a limited sample in order to estimate how the model is expected to perform in general when used to make predictions on data not used during the training of the model.
 
 The algorithm used for k-fold cross-validation is:
