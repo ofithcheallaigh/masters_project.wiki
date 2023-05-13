@@ -4,6 +4,7 @@
 * [Explanation of Terms][expla]
 * [Literature Review][litrev]
 * [Background Information][background]
+    * [Decision Trees and Cross Validation][dtcv]
     <!--- * [Discussion on Hardware and Software][hardware_software] --->
     <!--- * [Machine Learning at the Edge][edgeml] --->
     * [Machine Learning Algorithms][machlearnalgo]
@@ -13,7 +14,6 @@
 * [Data Collection][data_collection]
     <!--- * [Ultrasonic Sensor][ultra] --->
 * [Imbalanced Datasets][imbalance]
-* [Decision Trees and Cross Validation][dtcv]
 * [Data Analysis][data_intro]
     * [Data Analysis: EDA][eda]
     * [Data Analysis: Extra Analysis][extra_analysis]
