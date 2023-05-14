@@ -1,14 +1,16 @@
 # Introduction
 This section of the documentation will provide an overview of the `TensorFlow` system, which was developed by the Google Brain team, initially for internal use within Google.     
 
-`Tensorflow` has a flexible architecture which has been the most popular open source Python machine learning library. It was released in 2015 under the Apache licence. Over the years since its release, it has evolved into a full ecosystem of tools which are used for model development and deployment. Over that time too, a number of APIs have been developed with the specific aim of handling tasks such as data ingestion, transformation, feature engineering and model development.
+`Tensorflow` has a flexible architecture which has been the most popular open-source Python machine learning library. It was released in 2015 under the Apache licence. Over the years since its release, it has evolved into a full ecosystem of tools which are used for model development and deployment. Over that time too, a number of APIs have been developed with the specific aim of handling tasks such as data ingestion, transformation, feature engineering and model development.
 
 One such API is the `Keras` API. We will get to this later.
 
 As the name suggests, `Tensorflow` is built on tensors. `TensorFlow` is imported into Python as follows: `import tensorflow as tf`. Please note, the `as tf` is a convention, and is not required.
 
-A tensor is a multidimensional arrays with a uniform type. The list of data types available can be found at [1]. To keep things relatively simple, a tensor can be thought of as something similar to a `numpy.array`. There are a number of basic types of tensors:      
+A tensor is a multidimensional array with a uniform type. The list of data types available can be found at `[1]`. To keep things relatively simple, a tensor can be thought of as something similar to a `numpy.array`. There are a number of basic types of tensors:      
 
+<div align="center">
+ <table>
 | Rank | Type |
 |--------|--------|
 | 0 | Scalar |
@@ -16,6 +18,8 @@ A tensor is a multidimensional arrays with a uniform type. The list of data type
 | 2 | Matrix |
 | 3 | Cube |
 | 4 | n |
+ </table>
+</div>
 
 - The `scalar` contains a single value, and as such, has no axes. A rank 0 tensor could be constructed as: `rank0Tensor = tf.constant(1)`. By default, this will be an `int32` data type. 
 - The vector tensor is a list of values, and as such, has 1-axes. The vector tensor, or rank-1 tensor, can be constraucted as: `rank1Tensor = tf.constant([5.6, 3.0, 9.0])`. 
