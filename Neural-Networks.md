@@ -66,7 +66,7 @@ Building a neural network is an iterative task: the designer will choose the met
 When evaluating the network, these metrics will always need to be in the designer's mind.
 
 # References
-[1] http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf     
+[1] W. McCullough and W. Pitts, "A Logical Calculus of the Ideas Immanent in Nervous Activity," Bulletin of mathematical Biophysics, vol. 5, pp. 115-133, 1943.       
 [2] https://www.historyofinformation.com/detail.php?entryid=782    
 [3] https://screenrant.com/times-the-jetsons-predicted-the-future/#14-robot-servants     
 [4] https://towardsdatascience.com/understanding-neural-networks-19020b758230     
