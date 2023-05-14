@@ -52,6 +52,8 @@ were `W` is the weight, and `I` is the input. We can then apply the activation f
 
 Following this process, we can repeatedly calculate `Z` and apply the activation function to it, we can move from one layer to the next. 
 
+One key concept of neural networks is backpropagation. This is a process of working an error backwards from one layer, back to the next and assigning the correct amount of error to each neuron in the network. This error indicates how changing the weights and bias will affect the `cost function`. 
+
 In the neural network process, each neuron has its own weight and bias. Each neuron feeds into other neurons in the system. Each neuron can be imagined as a small model, so in effect, we have models connected to models. It is this connectedness and the ability to backpropagate that gives neural networks their strength.
 
 Building a neural network is an iterative task: the designer will choose the metrics they wish to examine. These could include:
