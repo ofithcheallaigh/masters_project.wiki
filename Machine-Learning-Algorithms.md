@@ -1,7 +1,7 @@
 # Introduction
 This section of the wiki will provide information on some of the algorithms used while carrying out initial data analysis. The algorithms which produced the most promising results were the `k-nearest neighbour` algorithm, and the `Decision Tree` algorithm, and as such they will be covered here.
 
-These are type of `classification` algorithms.
+These are types of `classification` algorithms.
 
 
 ## k-Nearest Neighbors     
@@ -21,13 +21,11 @@ The high-level steps for the KNN algorithm can be described as:
 - Select the k data points that are closest to the input data point
 - Use the labels from the k-nearest neighbours to predict the label of the new data point 
 
-The main steps listed above are shown in the diagram below [1]:
+The main steps listed above are shown in the diagram below `[1]`:
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/11619696/233284237-6bc5d015-9fc3-4a36-a0d9-69d2057082a4.png" />
 </p>
-
-
 
 ## Distances
 The goal of KNN is to determine the group of neighbours, to do this, the algorithm needs to determine distances. The process starts with a query point. The distance from a query point to its neighbours is determined. The distance is calculated using one of several possible distance measurement options. A popular one would be the Euclidean distance method, which uses the following equation:
@@ -55,7 +53,7 @@ One must be careful when setting a value for `k`, as wrong values can lead to ov
 The KNN algorithm has several advantages. First, it is called a "lazy" learning algorithm, meaning it does not require any training data to build a model, instead, as discussed, it stores all that training data, and uses that to make predictions. This means that KNN can be useful for smaller datasets. 
 
 ### Algorithm Pseudo-code
-Below is the pseudo-code for the KNN algorithm [3]:
+Below is the pseudo-code for the KNN algorithm `[3]`:
 1. Calculate $d(x,y)$ for `y=1,2,..., n`
 2. Arrange the calculated `n` distances in a non-decreasing order
 3. Choose a positive integer for `k`, and take the first `k` distance
@@ -66,7 +64,7 @@ Below is the pseudo-code for the KNN algorithm [3]:
 ## Decision Trees
 Decision trees are a powerful machine learning algorithm which can perform both classification and regression tasks and can be capable of fitting large, complex datasets. 
 
-Classification tasks can be broken into two steps: learning and prediction. In the learning step, the model is developed based on a provided dataset. In the prediction step, the trained model is used to make predictions on new data. Decision trees work by learning **decision rules** from prior data. These rules are then used to predict the class or value of a new data point [4].
+Classification tasks can be broken into two steps: learning and prediction. In the learning step, the model is developed based on a provided dataset. In the prediction step, the trained model is used to make predictions on new data. Decision trees work by learning **decision rules** from prior data. These rules are then used to predict the class or value of a new data point `[4]`.
 
 As one might expect, when discussing decision trees, there are a lot of tree-related terminologies. Some common terms used when discussing decision trees can be found in the [Explanation of Terms](https://github.com/ofithcheallaigh/masters_project/wiki/Explanation-of-Terms) section.
 
@@ -83,7 +81,7 @@ Decision trees themselves can be split into two groups:
 We can see that the type of decision tree needed for a task is based on the type of target variable. 
 
 ### Advantages and Disadvantages
-Decision trees have several advantages, which include [5]:
+Decision trees have several advantages, which include `[5]`:
 - Simple to understand and interpret
 - Can be visualised
 - Requires little data preparation (i.e. normalisation, dummy variables etc.)
@@ -91,7 +89,7 @@ Decision trees have several advantages, which include [5]:
 - Can be used for multi-output problems
 - Models can be validated using statistical tests and analysis
 
-Some disadvantages would include [5]:
+Some disadvantages would include `[5]`:
 - Trees can become overly complex, which do not generalise well (i.e. over-fitting)
 - Decision trees can be unstable, meaning that small changes in data can result in completely different trees
 - Some problems are not suited to analysis by decision trees
@@ -161,9 +159,7 @@ From the calculation above, we are getting a bit less than 1-bit of information,
 
 The use of entropy allows us to make decisions on what paths to follow in decision trees and where to make splits because the goal is to lower the entropy value of the target. 
 
-![#ff0000](https://placehold.co/15x15/ff0000/ff0000.png)`More work needs to be added to the explanation of entropy - it isn't too clear`.
-
-Information gain is a statistical property that measures how well a given attribute separates the training examples according to the target classification [4]. Coupling this with entropy, we can say that when working with decision trees, we want attributes with a high information gain value and a low entropy value. 
+Information gain is a statistical property that measures how well a given attribute separates the training examples according to the target classification `[4]`. Coupling this with entropy, we can say that when working with decision trees, we want attributes with a high information gain value and a low entropy value. 
 
 A very simple IG equation is:
 
@@ -172,7 +168,7 @@ A very simple IG equation is:
 ```
 Where the $Parent$ is the entropy before splitting, and the $Children$ is the entropy after splitting. 
 
-Information gain determines the reduction in uncertainty once the dataset has been split around a particular feature or attribute. As the information gain increases, and therefore entropy decreases, the related feature is more helpful to the classification process -- the feature with the highest information gain is the best feature on which to make a split [6].
+Information gain determines the reduction in uncertainty once the dataset has been split around a particular feature or attribute. As the information gain increases, and therefore entropy decreases, the related feature is more helpful to the classification process -- the feature with the highest information gain is the best feature on which to make a split `[6]`.
 
 ### Cross Validation
 Cross-validation is a statistical method used to estimate how well  ML models perform. 
