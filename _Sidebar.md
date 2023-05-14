@@ -21,7 +21,7 @@
     * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
     * [Data Analysis: Neural Networks][nn_analysis]
 * [Arduino Deployment][arduino]
-* [Evaluation and Apprisial]
+* [Evaluation and Apprisial][eval]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
