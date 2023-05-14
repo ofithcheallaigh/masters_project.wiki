@@ -11,3 +11,12 @@ This will be my footnote<sup>[1](#myfootnote1)</sup>.
 <a name="myfootnote1">1</a>: Footnote content goes here
 --->
 
+# Acknowledgements
+I would like to take this opportunity to express my deepest thank to my supervisor, Dr Ian Cleland, for their invaluable guidance and support throughout this research project. Dr Cleland was only too happy to discuss potential paths forward and offer critical feedback and encouragement which helped me focus my work. I am truly grateful for his unwavering support throughout this work.
+
+I would also like to thank Nevin Molyneaux, an embedded engineer who was always happy to answer my questions and whose suggestions were gratefully received. 
+
+I would like to thank my mother, Irene, and my dear friend, Níamh, who have always supported and encouraged me in everything I have done, and who would always listen when I talked about my research. These conversations always helped me clarify things.
+
+Thank you all.
+
