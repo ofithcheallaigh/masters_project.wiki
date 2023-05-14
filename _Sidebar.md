@@ -2,6 +2,7 @@
 * [Introduction][introduction]
 * [Glossary][gloss]
 * [Explanation of Terms][expla]
+* [Research Methodology][crisp]
 * [Literature Review][litrev]
 * [Background Information][background]
     <!---* [Decision Trees and Cross Validation][dtcv] --->
@@ -41,4 +42,5 @@
 [eda]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-EDA
 [extra_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Extra-Analysis
 [nn_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Neural-Networks
-[arduino]: https://github.com/ofithcheallaigh/masters_project/wiki/Arduino-Implementation
+[arduino]: https://github.com/ofithcheallaigh/masters_project/wiki/Arduino-Implementation      
+[crisp]: https://github.com/ofithcheallaigh/masters_project/wiki/CRISP-DM
