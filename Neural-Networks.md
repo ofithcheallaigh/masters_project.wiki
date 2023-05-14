@@ -69,5 +69,5 @@ When evaluating the network, these metrics will always need to be in the designe
 [1] W. McCullough and W. Pitts, "A Logical Calculus of the Ideas Immanent in Nervous Activity," Bulletin of mathematical Biophysics, vol. 5, pp. 115-133, 1943.       
 [2] History of Information, "McCulloch & Pitts Publish the First Mathematical Model of a Neural Network," [Online]. Available: https://www.historyofinformation.com/detail.php?entryid=782       
 [3] D. Striga, "14 Times the Jetsons Predicted the Future," 26 6 2016. [Online]. Available: https://screenrant.com/times-the-jetsons-predicted-the-future/#14-robot-servants.       
-[4] T. Yiu, "Understanding Neural Networks," 2 6 2019. [Online]. Available: https://towardsdatascience.com/understanding-neural-networks-19020b758230.
+[4] T. Yiu, "Understanding Neural Networks," 2 6 2019. [Online]. Available: https://towardsdatascience.com/understanding-neural-networks-19020b758230.      
 [x] A. L. Chandra, "McCulloch-Pitts Neuron — Mankind’s First Mathematical Model Of A Biological Neuron," 24 7 2018. [Online]. Available: https://towardsdatascience.com/mcculloch-pitts-model-5fdf65ac5dd1.       
