@@ -8,7 +8,7 @@ The investigation of the abilities of neural networks started with the `Keras Mo
 Hyperparameters were tuned with a few to find the best configuration which would work well for deployment on a constrained device.
 
 # Hyperparameter Tuning
-Two models were set up, with slightly different settings. The first has two `Dense` layers. The first layer used the `relu` activation function and had 2 neurons. The second `Dense` layer used used the `softmax` activation function and had 10 neurons. The optimiser is `adam` and the metrics are set for accuracy.
+Two models were set up, with slightly different settings. The first has two `Dense` layers. The first layer used the `relu` activation function and had 2 neurons. The second `Dense` layer used the `softmax` activation function and had 10 neurons. The optimiser is `adam` and the metrics are set for accuracy.
 
 This can be seen below:
 
@@ -96,7 +96,6 @@ The results for the `learning rate` of 0.01 is shown below:
 <p align="center">
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/c46521b2-f052-49c4-8a3b-51724d34d232">
 </p>
-
 
 
 Again, the accuracy scores are all very good. But what about the stability of the plot for the accuracy results? Below is the plot for 250 epochs, with a batch size of 64, but this time with a learning rate of 0.01:
