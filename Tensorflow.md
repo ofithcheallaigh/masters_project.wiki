@@ -10,7 +10,7 @@ As the name suggests, `Tensorflow` is built on tensors. `TensorFlow` is imported
 A tensor is a multidimensional array with a uniform type. The list of data types available can be found at `[1]`. To keep things relatively simple, a tensor can be thought of as something similar to a `numpy.array`. There are a number of basic types of tensors:      
 
 <div align="center">
- <table>
+
 | Rank | Type |
 |--------|--------|
 | 0 | Scalar |
@@ -18,7 +18,7 @@ A tensor is a multidimensional array with a uniform type. The list of data types
 | 2 | Matrix |
 | 3 | Cube |
 | 4 | n |
- </table>
+
 </div>
 
 - The `scalar` contains a single value, and as such, has no axes. A rank 0 tensor could be constructed as: `rank0Tensor = tf.constant(1)`. By default, this will be an `int32` data type. 
@@ -40,7 +40,7 @@ The rank 0, rank 1 and rank 2 tensors can be visualised as:
   <img src="https://user-images.githubusercontent.com/11619696/224580626-cd2e1299-1ffd-46f4-86a9-7a579cb2e0e9.png" />
 </p> 
 
-The cube tensor can be visually represented as [2]:
+The cube tensor can be visually represented as `[2]`:
 <p align="center">
     <img src="https://user-images.githubusercontent.com/11619696/224629929-695058af-ea77-40ba-82a1-6388e551dcdb.png" />
 </p>
@@ -55,11 +55,11 @@ The axes will be:
 </p>
 
 
-Tensors will typically contain floats, or integers, however it is not uncommon to see tensors containing complex numbers or strings. 
+Tensors will typically contain floats or integers, however, it is not uncommon to see tensors containing complex numbers or strings. 
 
 
 # Keras
-`Keras`, again, is an open source deep learning framework. It is also referred to as a high-level API. When the term "high level" is used, it implies that the lower level there is a body of code, functions, classes and so on, which actually executes the computations required to generate a model. This lower-level of code will include `TensorFlow`, `Theano` and the Microsoft Cognitive Toolkit (`CNTK`) [3]. So, essentially, `Keras` allows an easier method to access the lower level functionality. 
+`Keras`, again, is an open-source deep learning framework. It is also referred to as a high-level API. When the term "high level" is used, it implies that at the lower level, there is a body of code, functions, classes and so on, which actually executes the computations required to generate a model. This lower level of code will include `TensorFlow`, `Theano` and the Microsoft Cognitive Toolkit (`CNTK`) `[3]`. So, essentially, `Keras` allows an easier method to access the lower-level functionality. 
 
 
 ## Keras API
