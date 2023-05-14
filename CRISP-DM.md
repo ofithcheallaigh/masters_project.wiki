@@ -1,6 +1,8 @@
-# CRISP-DM Introduction
+# Introduction
 
-CRISP-DM stands for **Cross-Industry Standard Process for Data Mining**, and is an industry proven way to guide data mining projects. It is also generic enough that it can be used for most AI-type projects. 
+CRISP-DM is the methodology which will be followed throughout this research.
+
+CRISP-DM stands for **Cross-Industry Standard Process for Data Mining**, and is an industry-proven way to guide data mining projects. It is also generic enough that it can be used for most AI-type projects. 
 
 The life cycle is shown in the diagram below:
 <p align="center">
