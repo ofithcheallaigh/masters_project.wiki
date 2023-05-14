@@ -12,26 +12,26 @@
 
 This page will review how the data for this project was captured.    
 
-Data capture is an extremely important part of the project. In fact, it is _the_ most important part, because, without good data, we cannot expect good results.     
+Data capture is an essential part of the research. It is _the_ most important part because, with good data, we can expect good results.     
 
 This section of the Wiki will detail the data collection process.
 
 <a name="data-collection"/>    
   
 # Data Collection
-It is a reasonable thing to say that care, time and thought must be given to the data collection process. The process has three main stages under the headings `System`, `Objects` and `Format`. Each heading will have a number of sub-questions, which will need to be answered before data collection can start.
+Care, time, and thought must be given to the data collection process. The process has three main stages under the headings `System`, `Objects` and `Format`. In addition, each heading will have several sub-questions, which must be answered before data collection can start.
 
 <p align="center">
 <img src = "https://user-images.githubusercontent.com/11619696/228675953-40aad9dc-d36a-4d30-aca0-fa065762a6a3.png">
 </p>
 
 ## System    
-We can see from the figure above that the `System` section has a number of questions which are trying to determine the best method which can be employed to collect the data. There is no real question that this will be a microcontroller of some description used with a sensor.
+We can see from the figure above that the `System` section has several questions which are trying to determine the best method which can be employed to collect the data. There is no real question that this will be a microcontroller of some description used with a sensor.
 
 ### Microcontroller    
-As any electronics engineer or hobbyist will tell you, there is a wide range of microcontrollers on the market today, but when looking for a microcontroller to use in a TinyML application, we need to make sure that it is a 32-bit platform. TinyML applications are written in C++, and this has been very well tested on the Arm Cortex-M Series architecture and has been ported to other applications, such as the ESP32 [4].
+As any electronics engineer or hobbyist will tell you, a wide range of microcontrollers are on the market today. Still, when looking for a microcontroller for a TinyML application, we need to ensure that it is a 32-bit platform. TinyML applications are written in C++, and this has been very well tested on the Arm Cortex-M Series architecture and has been ported to other applications, such as the ESP32 `[4]`.
 
-A list of microcontrollers which can be used for a TinyML project are given below:
+A list of microcontrollers which can be used for a TinyML project is given below:
 - [Arduino Nano 33 BLE Sense](https://store-usa.arduino.cc/products/arduino-nano-33-ble-sense-with-headers)
 - [Adafruit TensorFlow Lite for Microcontrollers Kit](https://www.adafruit.com/product/4317)
 - [Adafruit EdgeBadge](https://www.adafruit.com/product/4400)
@@ -42,13 +42,13 @@ A list of microcontrollers which can be used for a TinyML project are given belo
 - [Synopsys DesignWare ARC EM Software Development Platform](https://www.synopsys.com/dw/ipdir.php?ds=arc-em-software-development-platform)      
 - [STM32F746 Discovery kit](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html)      
 
-This is not an exhaustive list and also does not cover the potential applications which could be covered by FPGAs. 
+This is not an exhaustive list and does not cover the potential applications that FPGAs could cover. 
 
 We will not go into an extensive discussion here on microcontrollers, as this is covered [here](https://github.com/ofithcheallaigh/masters_project/wiki/Discussion-on-Hardware-and-Software#hardware)
 
 
 <a name="sensor-selection"/>
-As the project got underway, a crucial point was reached when a decision had to be made on what sensor would be used for the data capture. An initial assessment was done on different sensors which could fit the scope of the project, keeping in mind considerations such as size, cost, accuracy sensor interface, range and voltage.
+As the project got underway, a crucial point was reached when a decision had to be made on what sensor would be used for the data capture. First, an initial assessment was done on different sensors which could fit the scope of the project, keeping in mind considerations such as size, cost, accuracy of sensor interface, range and voltage.
 
 With these things in mind, the following list of options was compiled:
 - Garmin LIDAR-Lite Optical Distance Sensor (V3)
@@ -68,7 +68,7 @@ The table below will detail some of the features of each:
 | Large Ultrasonic (Sonar) with horn and UART Output | 28 cm - 600 cm | - | - | - | 1 cm ± 0.5% | 3.3 - 5 V | UART | $29 |
 | Adafruit MLX90640 IR Thermal Camera - 55 degree | - | 25.7 mm | 17.7 mm | 16.0 mm | - 3.3 V | I2C | $75 |
 
-The main characteristics detailed above were scored in a weighted-scoring system, where the characteristics were weighted with numbers 1 to 7, where 1 was the least important characteristic, and 7 is the most important characteristic. After that, each characteristic was given a score of 1 if the characteristic for a particular feature was good, a score of 0 if it wasn't important, and -1 if it was bad. As an example, a score of -1 would be assigned to the cost of a very expensive sensor. 
+The main characteristics detailed above were scored in a weighted-scoring system. First, the factors were weighted with numbers 1 to 7, where 1 was the least important characteristic, and 7 was the most important characteristic. After that, each characteristic was given a score of 1 if the characteristic for a particular feature was good, a score of 0 if it wasn't important, and -1 if it was bad. So, for example, a score of -1 would be assigned to the cost of a very expensive sensor. 
 
 The full table can scores can be seen below:
 
@@ -76,7 +76,7 @@ The full table can scores can be seen below:
 <img src = "https://github.com/ofithcheallaigh/masters_project/assets/11619696/8d4b9ae2-c2ab-4995-b967-93fca00c4b7e" >
 </p>
 
-We can see from this table that the ultrasonic distance sensor and the large ultrasonic sensor both scored the same. The decision then came down to availability. Having a number of ultrasonic distance sensors available means that that sensor was picked. 
+We can see from this table that the ultrasonic distance sensor and the large ultrasonic sensor both scored the same. The decision then came down to availability. Having several ultrasonic distance sensors available means that that sensor was picked. 
 
 
 ### Ultrasonic Sensor
@@ -85,7 +85,7 @@ This section of the wiki will go into the operation of the ultrasonic sensor, wh
 <a name="how-it-works"/>
 
 #### How Does the Ultrasonic Sensor Work?
-The ultrasonic sensor's operating principle is quite simple. It works by emitting a sound wave (at 40 kHz) and then waits for that wave to be reflected back, calculating the distance the wave travelled based on the time it took to receive that return signal `[1]`. The set-up is shown in the diagram below:
+The ultrasonic sensor's operating principle is quite simple. It works by emitting a sound wave (at 40 kHz) and then waiting for that wave to be reflected back, calculating the distance the wave travelled based on the time it took to receive that return signal `[1]`. The setup is shown in the diagram below:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/11619696/221373557-c256b903-30b5-468c-b932-0637306434b3.png" />
@@ -103,11 +103,11 @@ $$ D = (C * T)/2 $$
 
 Where `D` is the distance, `C` is the speed of sound in air (taken as 343m/s at room temperature) and `T` is the time.
 
-The ultrasonic sensor used in this project was the HC-SR04 `[3]`. The main features of the HC-SR04 include which are important for this project:
+The ultrasonic sensor used in this project was the HC-SR04 `[3]`. The main features of the HC-SR04 include which are essential for this research:
 - Range of 2 cm to 400 cm 
 - Measuring angle of 15&deg;
 
-The sensor requires certain inputs which are provided by a microcontroller, which for this project, during the data collection phase is the Arduino Uno.   
+The sensor requires specific inputs provided by a microcontroller, which for this project, during the data collection phase, is the Arduino Uno.   
 
 <a name="grid-layout"/>    
 
