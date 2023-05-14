@@ -42,6 +42,12 @@ TimyML hardware is produced by a number of manufacturers. These include the Spar
 
 A lot of these systems contain sensors onboard the MCU, but these systems are not limited to these onboard sensors. External sensors can be added via the pins provided by the MCU. These pins can be configured as general-purpose input and output (GPIO) pins.
 
+Edge AI is built on constrained devices, such as microcontrollers (MCU). Constrained devices, such as microcontrollers, are the primary platform for edge AI applications. The limited processing power, available memory and power consumption are the main factors constraining these devices.
+
+The processor is the centre of the whole system, with the processor being the element that runs applications and runs the algorithm for an AI application. Depending on the system, there may also be co-processors or accelerators. An accelerator is a bit of hardware designed to carry out a specific task. For example, one typical accelerator would be a floating-point unit (FPU), which will be added to a system to carry out floating-point arithmetic as quickly as possible. Other accelerators which could be common in edge AI applications would be digital signal processing (DSP) blocks and linear algebra blocks.
+
+Another type of hardware configuration would be the field programmable gate array (FPGA). An FPGA is an IC which allows the user to configure the hardware to meet the requirements of the project. Using FPGAs allows the developer to build a processor that is specific and tailored to running machine learning models and so on. The flexibility that FPGAs allow means they are an excellent platform for developing AI accelerators. Intel has a range of FPGAs which allow real-time, low-latency, and low-power deep learning inference. A number of devices such as the Intel Cyclone. Other manufacturers are producing AI-focused FPGAs, such as Qualcomm, which has, among other systems, the Snapdragon, which is a System on Chip (SoC) which contains a CPU and GPU and is very power efficient. 
+
 #### Software
 There are two main languages typically involved in TinyML, these are: Python and C. Python is typically used for data analysis and model training, and C, the standard language of embedded systems, is used to program the MCU. 
 
