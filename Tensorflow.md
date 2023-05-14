@@ -81,8 +81,8 @@ from keras import Sequential
 
 When using the `Sequential` model within `Keras`, there are a number of metrics we can use. A metric is a parameter, or a function, that can be used to evaluate the performance of a model. Metrics can have an impact on the performance of the models, and as such, care needs to be taken in their selection.
 
-# Refernces
-[1] https://www.tensorflow.org/api_docs/python/tf/dtypes     
-[2] https://www.tensorflow.org/guide/tensor    
-[3] https://learning.oreilly.com/library/view/tensorflow-2-pocket/9781492089179/ch01.html#keras_api  
-[4] https://machinelearningmastery.com/rectified-linear-activation-function-for-deep-learning-neural-networks/      
+# Sources
+[1] TensorFlow Org, "Module: tf.dtypes," [Online]. Available: https://www.tensorflow.org/api_docs/python/tf/dtypes.         
+[2] TensorFlow Org, "Introduction to Tensors" [Online]. Available: https://www.tensorflow.org/guide/tensor         
+[3] K. Tung, "Chapter 1. Introduction to TensorFlow 2," in TensorFlow 2 Pocket Reference, O'Reilly Media, Inc., 2021.      
+[4] J. Brownlee, "A Gentle Introduction to the Rectified Linear Unit (ReLU)," 20 8 2020. [Online]. Available: https://machinelearningmastery.com/rectified-linear-activation-function-for-deep-learning-neural-networks/.     
