@@ -54,6 +54,14 @@ Following this process, we can repeatedly calculate `Z` and apply the activation
 
 In the neural network process, each neuron has its own weight and bias. Each neuron feeds into other neurons in the system. Each neuron can be imagined as a small model, so in effect, we have models connected to models. It is this connectedness and the ability to backpropagate that gives neural networks their strength.
 
+Building a neural network is an iterative task: the designer will choose the metrics they wish to examine. These could include:
+- Accuracy: A measure of the number of correctly classified samples from the total examples in the dataset
+- Precision: A measure of the true positives (i.e. correctly identified positive samples) out of all the samples which a model has identified as positive
+- Recall: A measure of the number of true positives present in all positive samples
+- F1 Score: The F1-score sums up the predictive performance of a model using the precision and recall values
+- AUC: The Area Under the Curve is the measure of the separability, or, to put it another way, it is the measure of how well a model can distinguish between classes.
+
+These metrics will always need to be in the designer's mind when evaluating the network.
 
 
 # References
