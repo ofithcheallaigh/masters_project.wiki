@@ -183,7 +183,7 @@ print("Model is %d bytes" % basic_model_size)
 import os
 model_h_size = os.path.getsize("object_detect.h")
 print(f"Header file, object_model.h, is {model_h_size:,} bytes.")
-print("\nOpen the side panel (refresh if needed). Double click object_model_reduced_dataset_450_128_sdg.tflite.h to download the file.")
+print("\nOpen the side panel (refresh if needed). Double click object_model.h to download the file.")
 
 ```
 This code is taken from the `TensorFlow Lite` tutorials.
