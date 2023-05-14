@@ -21,6 +21,7 @@
     * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
     * [Data Analysis: Neural Networks][nn_analysis]
 * [Arduino Deployment][arduino]
+* [Evaluation and Apprisial]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
@@ -44,3 +45,4 @@
 [nn_analysis]: https://github.com/ofithcheallaigh/masters_project/wiki/Data-Analysis:-Neural-Networks
 [arduino]: https://github.com/ofithcheallaigh/masters_project/wiki/Arduino-Implementation      
 [crisp]: https://github.com/ofithcheallaigh/masters_project/wiki/CRISP-DM
+[eval]: https://github.com/ofithcheallaigh/masters_project/wiki/Evaluation
