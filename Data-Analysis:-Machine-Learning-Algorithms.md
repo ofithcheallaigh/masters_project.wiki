@@ -3,11 +3,11 @@ This section will contain the results of work carried out to obtain the initial 
 
 The data was processed first to understand how well various models could be trained to detect if there was an object in place. After that, the data was trained to determine how well a model could be trained to detect if there was an object when looking at the grids. 
 
-Please note, both my MSc Machine Learning module and Deep Learning module were used as sources for this analysis.
+Please note both my MSc Machine Learning module and Deep Learning module were used as sources for this analysis.
 
 # Classification Analysis
 ## Binary Search
-The datasets were first processed through a number of ML classification algorithms to understand how well the ML techniques were at detecting the presence of an object. In this analysis, each dataset for an object is processed alongside the dataset for no object.
+The datasets were first processed through several ML classification algorithms to understand how well the ML techniques were at detecting the presence of an object. In this analysis, each dataset for an object is processed alongside the dataset for no object.
 
 The models selected for the task were:
 - Logistic Regression
@@ -25,7 +25,7 @@ data.columns=["Channel1","Channel2","LabelObject","Grid"] # Assign column names
 ```
 The features were assigned to a variable name `feature_names = ['Channel1','Channel2'] # Features we are interested in`, to allow for ease of selection.
 
-Next, the `LabelObject`, which in the original dataset were a `Yes`, for an object being present, and a `No`, for no object is present, were replaced with a 1 and a 0:
+Next, the `LabelObject`, which in the original dataset was a `Yes`, for an object being present, and a `No`, for no object being present, was replaced with a 1 and a 0:
 ```
 # Replaces Yes/No with 1/0. Required because some algorithms will not accept categorical data
 data.LabelObject.replace(('Yes', 'No'), (1, 0), inplace=True) 
@@ -44,7 +44,7 @@ X_train = scaler.fit_transform(X_train)
 X_test = scaler.transform(X_test)
 ```
 
-Then we process the data through the models to determine how well they preform:
+Then we process the data through the models to determine how well they perform:
 ```
 # The sections below generate the model accuracy scores
 # Model: Logistic regression
@@ -83,8 +83,6 @@ Please note the accuracy results are presented to two significant figures, and c
 </p>
 
 
-
-   
 The results of this analysis can be seen below:
 <p align="center">
 <img src="https://github.com/ofithcheallaigh/masters_project/assets/11619696/622d74a4-96f0-45ff-9fb9-39d9dab62ada">
@@ -104,7 +102,7 @@ Running the models produces the following results:
 
 This analysis shows that, like the binary search, the models are able to detect with high accuracy, the presence of an object. And like the grid analysis, it can be seen that the `Decision Tree Classifier` and the `K-Nearest Neighbours` classifier produce an accuracy of 100% for both the training and testing datasets. 
 
-The fact that most of the results for the binary analysis and the grid analysis and the same for the training and test datasets could be due to the fact that there is not a lot of variation in the data, due to the fact that the measurement set up and the object, do not move throughout the data collection process (do not move when placed in a grid, that is). This will likely mean that there is not a lot of variation in the data, so the split generated for training "looks" a lot like that data split for testing. One way to investigate this is to pass data to the algorithms that they have not seen previously. The outcome of this analysis will guide the future of the research because based on what this analysis indicates, there may be no need to implement a navigation system using machine learning techniques when potentially a threshold value enclosed in some `if` statement could suffice, i.e. if less than the threshold, there is an object. And while this may be enough to detect an object, it does not help a person navigate a hallway. 
+The fact that most of the results for the binary analysis and the grid analysis and the same for the training and test datasets could be due to the fact that there is not a lot of variation in the data, due to the fact that the measurement set up and the object, do not move throughout the data collection process (do not move when placed in a grid, that is). This will likely mean that there is not a lot of variation in the data, so the split generated for training "looks" a lot like that data split for testing. One way to investigate this is to pass data to the algorithms that they have not seen previously. The outcome of this analysis will guide the future of the research because based on what this analysis indicates, there may be no need to implement an object detection system using machine learning techniques when potentially a threshold value enclosed in some `if` statement could suffice, i.e. if less than the threshold, there is an object. And while this may be enough to detect an object, it does not help a person navigate a hallway. However, a threshold could be helpful in a system algorithm as a lead into the navigation section. For example, first, detect an object, then try and navigate around that object.
 
 ## Unseen data investigation
 To be able to pass unseen data to the algorithm, the code has to be modified slightly. The data is imported as normal, however, the datasets are processed differently, as shown below:
@@ -188,7 +186,7 @@ print('Accuracy of GNB classifier on test set: {:.2f}'.format(gnb.score(X_test_n
 With this, the system is trained using one set of data and tested using unseen data.
 
 The algorithms were run for each of the following situations:
-1. Run 1
+1. Run 1s
     - Trained on: `closed door`, `display stand`,`large bin` datasets
     - Tested on: `storage box` dataset
 2. Run 2
@@ -224,7 +222,7 @@ With this change completed, the following results are found:
 
 These results show a familiar pattern with the `Decision Tree Classifier` and the `K-Nearest Neigbhours` algorithms, in that the training accuracy is 100%, however, there is a large drop in the accuracy scores for the grid analysis when using unseen data. 
 
-This analysis produces a number of outcomes. First, having a threshold value alone to help detect an object is possible, but it does not help with navigation. Second, machine learning techniques alone are not sufficient to be able to detect objects which the algorithms were trained on. This second point leaves two possible solutions:
+This analysis raises a few questions. First, having a threshold value alone to help detect an object is possible, but it does not help with navigation. Second, machine learning techniques alone are not sufficient to be able to detect objects which the algorithms were trained on. This second point leaves two possible solutions:
 1. Train the machine learning algorithms on data from as many objects as possible
 2. Use deep learning techniques to detect objects.
 
