@@ -47,7 +47,7 @@ response = inputTable.LabelObject;
 trainedDecisionTreeModel = fitctree(predictors,response);
 validationAccuracy = 1 - loss(trainedDecisionTreeModel,predictors,response);
 
-% ~~ Graphic respresentation of the tree ~~
+% ~~ Graphic display of the tree ~~
 view(trainedDecisionTreeModel,'mode','graph')
 
 predicatedY = resubPredict(trainedDecisionTreeModel); 
@@ -57,7 +57,7 @@ predicatedY = resubPredict(trainedDecisionTreeModel);
 % First, get the size of the data
 [m,n] = size(inputTable);
 
-% Generate a vector containing random permutation of the integers from 1 to n without repeating
+% Generate a vector containing a random permutation of the integers from 1 to n without repeating
 idx = randperm(m);
 
 
@@ -145,9 +145,6 @@ displayStand = readtable("grid0_displaystand_clearhallway.csv");
 largeBin = readtable("grid0_largebin_clearhallway.csv");
 storageBox = readtable("grid0_storagebox_clearhallway.csv");
 
-% distrinution
-
-
 inputTable = vertcat(closedDoor,displayStand,largeBin,storageBox);
 
 predictorNames = {'Channel1','Channel2'};
@@ -160,8 +157,8 @@ response = inputTable.LabelObject;
 
 mdl = fitcknn(predictors,response,'NumNeighbors',2); % Will be 2 or 10, depending on binary or grid
 
-% Now we will carry out cross validation of the model using crossval, 
-% using 5-fold cross validation
+% Now we will carry out cross-validation of the model using crossval, 
+% using x-fold cross-validation
 cvmdl1= crossval(mdl,'KFold',10);
 
 % We can use Holdout to keep 30% of the data for evaluation
