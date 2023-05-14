@@ -44,6 +44,8 @@ Let us look at a situation where 1 input is fed into 2 neurons with a `sigmoid` 
 The notation $W_{1,1}$ indicates a weight that lives in the connection between `input1` and `Neuron1`, and $W_{1,2}$ denotes an connection that lives between `input1` and `Neuron2` [4].
 
 
+
+
 # References
 [1] http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf     
 [2] https://www.historyofinformation.com/detail.php?entryid=782    
