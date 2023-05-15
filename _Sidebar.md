@@ -23,6 +23,7 @@
 * [Arduino Deployment][arduino]
 * [Quantisation][quant]
 * [Evaluation and Apprisial][eval]
+* [Imports][lib]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
 [edgeml]: https://github.com/ofithcheallaigh/masters_project/wiki/ML-at-the-Edge
@@ -48,3 +49,4 @@
 [crisp]: https://github.com/ofithcheallaigh/masters_project/wiki/CRISP-DM
 [eval]: https://github.com/ofithcheallaigh/masters_project/wiki/Evaluation
 [quant]: https://github.com/ofithcheallaigh/masters_project/wiki/Quantisation
+[lib]: https://github.com/ofithcheallaigh/masters_project/wiki/Mics:-Library-Imports
