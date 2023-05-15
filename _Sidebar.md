@@ -21,6 +21,7 @@
     * [Data Analysis: Machine Learning Algorithms][data_initial_ml]
     * [Data Analysis: Neural Networks][nn_analysis]
 * [Arduino Deployment][arduino]
+* [Quantisation][quant]
 * [Evaluation and Apprisial][eval]
 
 [introduction]: https://github.com/ofithcheallaigh/masters_project/wiki/Introduction
@@ -46,3 +47,4 @@
 [arduino]: https://github.com/ofithcheallaigh/masters_project/wiki/Arduino-Implementation      
 [crisp]: https://github.com/ofithcheallaigh/masters_project/wiki/CRISP-DM
 [eval]: https://github.com/ofithcheallaigh/masters_project/wiki/Evaluation
+[quant]: https://github.com/ofithcheallaigh/masters_project/wiki/Quantisation
